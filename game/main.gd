@@ -267,7 +267,7 @@ func wardrobe(at: int) -> void:
 	var show_doll := func() -> void:
 		Ui.clear(doll); var riding: bool = tabs.current_tab == 2; var r := Rig.new().setup(id, worn); doll.add_child(r); cam.position.z = 4.3 if not riding else 7.0; cam.position.y = 1.15 if not riding else 1.6; doll.rotation.y = 0.35 if not riding else 0.9
 		if riding: r.riding = true; r.position.y = Data.CHARS[id].seat; doll.add_child(Horse.new().setup(Data.CHARS[id].horse, 0, worn))
-	Ui.label(v, Data.full_name(id), "LightHeadingLabel", 0, 1); var nav := Ui.box(v, false, 20, 1); var prev := Ui.button(nav, "", "IconButton", "back"); prev.pressed.connect(wardrobe.bind((at + 7) % 8)); var nx := Ui.button(nav, "", "IconButton", "play"); nx.pressed.connect(wardrobe.bind((at + 1) % 8))
+	Ui.label(v, Data.full_name(id), "LightHeadingLabel", 0, 1); var nav := Ui.box(v, false, 20, 1); var prev := Ui.button(nav, "", "IconButton", "back"); prev.pressed.connect(wardrobe.bind((at + 7) % 8)); var nx := Ui.button(nav, "", "IconButton", "next"); nx.pressed.connect(wardrobe.bind((at + 1) % 8))
 	var sets := [["hat", Data.HATS, "hat_"], ["bandana", Data.BANDANAS, "bandana_"], ["saddle", Data.SADDLES, ""]]
 	for q in 3:
 		var kind: String = sets[q][0]; var g := tabs.get_child(q); Ui.clear(g); var group: Array = []
