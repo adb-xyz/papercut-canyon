@@ -140,7 +140,7 @@ func _physics_process(dt: float) -> void: if running: step(dt)
 func step(dt: float) -> void:
 	if over: return
 	t += dt
-	for a in actors: a.cmd = Pads.read(a.seat.dev) if a.seat.human() else Bot.think(a, self, dt)
+	for a in actors: a.cmd = Pads.read(a.seat.dev) if a.seat.human() and not a.seat.sim else Bot.think(a, self, dt)
 	abilities()
 	for a in actors: a.step(dt)
 	apart()

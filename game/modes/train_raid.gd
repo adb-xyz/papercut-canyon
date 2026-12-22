@@ -42,7 +42,7 @@ func step(dt: float) -> void:
 	for t in w.things: if t is Patch and not t.kind == "strike": t.position.x -= scroll * 0.35 * dt
 func hold(a: Actor, dt: float, held: bool) -> bool:
 	if not held or a.seat.team != 1 or not a.deck or absf(a.position.x - pin_x()) > 1.1 or not a.able(): return false
-	prog += dt / (PIN[lost] * [1.0, 0.8, 1.05, 1.5, 1.4][Game.team(0).size()]); a.channel = clampf(prog, 0.01, 1.0)
+	prog += dt / (PIN[lost] * [1.0, 1.0, 1.18, 1.65, 1.65][Game.team(0).size()]); a.channel = clampf(prog, 0.01, 1.0)
 	if prog >= 1.0: a.seat.add("wagon"); a.say("Loose!", 1.0); uncouple()
 	return true
 func uncouple() -> void:

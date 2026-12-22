@@ -28,8 +28,9 @@ func falls_off(a: Actor) -> bool:
 	var second: bool = w.t - wobble.get(a, -9.0) < 3.0; wobble[a] = w.t; return second
 func may_dismount(_a: Actor) -> bool: return true
 # The lasso wins the fights at the gate, so the Indians are quicker here. By team size, found with tools/sim.gd.
-const PACE := {2: [0.9, 1.0], 3: [0.82, 1.05], 4: [0.8, 1.08]}
-func pace(a: Actor) -> float: return PACE.get(Game.team(0).size(), [1.0, 1.0])[a.seat.team] * (0.85 if a.mount else 1.0)
+const PACE := {2: [0.78, 1.1], 3: [0.63, 1.18], 4: [0.67, 1.15]} # bots
+const PEOPLE := [0.9, 1.0] # a person should never feel slow
+func pace(a: Actor) -> float: return (PEOPLE if a.seat.human() else PACE.get(Game.team(0).size(), PEOPLE))[a.seat.team] * (0.85 if a.mount else 1.0)
 func grit() -> float: return 6.0
 func score(t: int) -> String: return "Horses %d" % w.horses.filter(func(h: Horse) -> bool: return h.team == t).size()
 func winner() -> int:

@@ -59,7 +59,7 @@ func pulls(a: Actor, dt: float) -> bool:
 	if a.seat.human(): return a.cmd.tool or a.cmd.act
 	a.brain.shy = maxf(0.0, a.brain.get("shy", 0.0) - dt)
 	if phase == "wait": return a.brain.shy > 0.0 and w.rng.randf() < dt * 0.10
-	if not react.has(a): react[a] = [0.62, 0.42, 0.29][int(Game.rules().level)] * w.rng.randf_range(0.75, 1.35) + (0.08 if a.brain.shy > 0.0 else 0.0)
+	if not react.has(a): react[a] = [1.0, 0.68, 0.42][mini(2, Bot.level(a))] * w.rng.randf_range(0.75, 1.35) + (0.08 if a.brain.shy > 0.0 else 0.0)
 	return drawn >= react[a]
 func over(t: int, foul: bool) -> void:
 	phase = "after"; clock = 2.0

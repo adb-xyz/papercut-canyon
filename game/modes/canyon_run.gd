@@ -19,7 +19,7 @@ func setup() -> void:
 func escorts() -> int:
 	return w.actors.filter(func(a: Actor) -> bool: return a.seat.team == 1 and a.able() and absf(a.position.x - front + 2.0) < 5.5 and not a.position.z > 6.0).size()
 func step(dt: float) -> void:
-	var n := escorts(); front += dt * (0.07 + 0.25 * minf(1.0, float(n) / maxf(1.0, Game.team(1).size() * 0.5)))
+	var n := escorts(); front += dt * [1.6, 1.6, 1.6, 1.6, 1.7][Game.team(0).size()] * (0.07 + 0.25 * minf(1.0, float(n) / maxf(1.0, Game.team(1).size() * 0.5)))
 	for a in w.actors: if a.seat.team == 1 and a.able() and absf(a.position.x - front + 2.0) < 5.5: a.seat.add("escort", dt)
 	for b in herd:
 		if b.home: continue
@@ -53,7 +53,7 @@ func draw_ropes() -> void:
 func on_lasso(b: Beast, a: Actor) -> bool:
 	if a.seat.team != 0 or b.tow or b.home or a.tow: return false
 	b.tow = a; a.tow = b; w.sound("neigh", b.position); return true
-func pace(a: Actor) -> float: return [0.33, 0.3, 0.26, 0.245, 0.14][Game.team(0).size()] if a.tow else 1.0
+func pace(a: Actor) -> float: return [0.2, 0.19, 0.19, 0.2, 0.16][Game.team(0).size()] if a.tow else 1.0
 func score(t: int) -> String: return "Rustled %d of %d" % [rustled, total - NEED + 1] if t == 0 else "Safe %d of %d" % [out, NEED]
 func winner() -> int: return 0
 func focus() -> Array: return [Vector3(front, 1, 0)]
