@@ -1,0 +1,627 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_7qni4"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/tall_tales.png" id="2_anvc7"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_s7nsq"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/back.png" id="4_4d44c"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/copy.png" id="5_kx22e"]
+[ext_resource type="Texture2D" path="res://ui/hud/marker_cowboy.png" id="6_og0rt"]
+[ext_resource type="Texture2D" path="res://ui/hud/seat_cowboy.png" id="7_i18hq"]
+[ext_resource type="Texture2D" path="res://ui/portraits/sheriff_neutral.png" id="8_uud3i"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/ready.png" id="9_8ai4i"]
+[ext_resource type="Texture2D" path="res://ui/portraits/wrangler_neutral.png" id="10_aj8mw"]
+[ext_resource type="Texture2D" path="res://ui/portraits/engineer_neutral.png" id="11_d7hho"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/bot.png" id="12_jlsbl"]
+[ext_resource type="Texture2D" path="res://ui/hud/seat_empty.png" id="13_bdb6d"]
+[ext_resource type="Texture2D" path="res://ui/hud/marker_indian.png" id="14_lcla5"]
+[ext_resource type="Texture2D" path="res://ui/hud/seat_indian.png" id="15_7nj14"]
+[ext_resource type="Texture2D" path="res://ui/portraits/rider_neutral.png" id="16_a2dag"]
+[ext_resource type="Texture2D" path="res://ui/portraits/archer_neutral.png" id="17_cwb6n"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/clock.png" id="18_gywgy"]
+[ext_resource type="Texture2D" path="res://ui/portraits/herder_neutral.png" id="19_g1g1v"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/swap.png" id="20_7qj1u"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/hat.png" id="21_yn6x7"]
+
+[node name="Lobby" type="Control" unique_id=326718945]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_7qni4")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=2042512256]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_anvc7")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=820240569]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_s7nsq")
+expand_mode = 1
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=442939446]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 36
+theme_override_constants/margin_top = 36
+theme_override_constants/margin_right = 36
+theme_override_constants/margin_bottom = 36
+
+[node name="Page" type="VBoxContainer" parent="Margin" unique_id=1797789767]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Margin/Page" unique_id=485846039]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="BackButton" type="Button" parent="Margin/Page/Header" unique_id=1385271220]
+layout_mode = 2
+size_flags_vertical = 4
+theme_type_variation = &"IconButton"
+icon = ExtResource("4_4d44c")
+
+[node name="Text" type="Label" parent="Margin/Page/Header" unique_id=1707648352]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"LightTitleLabel"
+text = "Lobby"
+
+[node name="RoomCode" type="PanelContainer" parent="Margin/Page/Header" unique_id=1818437563]
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Header/RoomCode" unique_id=1285900844]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Text" type="Label" parent="Margin/Page/Header/RoomCode/Row" unique_id=781377351]
+layout_mode = 2
+text = "Room code"
+
+[node name="Text2" type="Label" parent="Margin/Page/Header/RoomCode/Row" unique_id=397897467]
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+text = "K7M2QX"
+
+[node name="CopyButton" type="Button" parent="Margin/Page/Header/RoomCode/Row" unique_id=1098705733]
+layout_mode = 2
+size_flags_vertical = 4
+theme_type_variation = &"IconButton"
+icon = ExtResource("5_kx22e")
+
+[node name="Teams" type="HBoxContainer" parent="Margin/Page" unique_id=2109596200]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 28
+
+[node name="Cowboys" type="PanelContainer" parent="Margin/Page/Teams" unique_id=225653544]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"CowboyPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Teams/Cowboys" unique_id=1842905836]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Teams/Cowboys/Column" unique_id=1001220881]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MarkerCowboy" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Row" unique_id=1755767425]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_og0rt")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Row" unique_id=1822279377]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+text = "Cowboys"
+
+[node name="Seat" type="HBoxContainer" parent="Margin/Page/Teams/Cowboys/Column" unique_id=678795998]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Frame" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat" unique_id=1028893617]
+custom_minimum_size = Vector2(112, 112)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_i18hq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat/Frame" unique_id=20974838]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 104.0
+offset_bottom = 98.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_uud3i")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="VBoxContainer" parent="Margin/Page/Teams/Cowboys/Column/Seat" unique_id=2050249978]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Seat/Name" unique_id=25741121]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Dana"
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Seat/Name" unique_id=2009359558]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 24
+text = "The Sheriff"
+
+[node name="State" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat" unique_id=1559424414]
+modulate = Color(1, 0.8235294, 0.34117648, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_8ai4i")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Seat2" type="HBoxContainer" parent="Margin/Page/Teams/Cowboys/Column" unique_id=2035656179]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Frame" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat2" unique_id=37581198]
+custom_minimum_size = Vector2(112, 112)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_i18hq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat2/Frame" unique_id=722023356]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 104.0
+offset_bottom = 98.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("10_aj8mw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="VBoxContainer" parent="Margin/Page/Teams/Cowboys/Column/Seat2" unique_id=1556974932]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Seat2/Name" unique_id=1677761015]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Milo"
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Seat2/Name" unique_id=321550198]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 24
+text = "The Wrangler"
+
+[node name="State" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat2" unique_id=1919749356]
+modulate = Color(1, 0.8235294, 0.34117648, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_8ai4i")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Seat3" type="HBoxContainer" parent="Margin/Page/Teams/Cowboys/Column" unique_id=69291948]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Frame" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat3" unique_id=1073169798]
+custom_minimum_size = Vector2(112, 112)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_i18hq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat3/Frame" unique_id=453106983]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 104.0
+offset_bottom = 98.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("11_d7hho")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="VBoxContainer" parent="Margin/Page/Teams/Cowboys/Column/Seat3" unique_id=1901935272]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Seat3/Name" unique_id=1523292862]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Bot"
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Seat3/Name" unique_id=950833792]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 24
+text = "The Engineer"
+
+[node name="State" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat3" unique_id=175738431]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("12_jlsbl")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Seat4" type="HBoxContainer" parent="Margin/Page/Teams/Cowboys/Column" unique_id=649685452]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Frame" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Seat4" unique_id=1200841033]
+custom_minimum_size = Vector2(112, 112)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("13_bdb6d")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="VBoxContainer" parent="Margin/Page/Teams/Cowboys/Column/Seat4" unique_id=882455511]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Seat4/Name" unique_id=888767937]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Open seat"
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Cowboys/Column/Seat4/Name" unique_id=1054844767]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 24
+text = "Press a button to join"
+
+[node name="Indians" type="PanelContainer" parent="Margin/Page/Teams" unique_id=1544659158]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"IndianPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Teams/Indians" unique_id=1484346820]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Teams/Indians/Column" unique_id=164734258]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MarkerIndian" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Row" unique_id=463878097]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("14_lcla5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Indians/Column/Row" unique_id=167513311]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+text = "Indians"
+
+[node name="Seat" type="HBoxContainer" parent="Margin/Page/Teams/Indians/Column" unique_id=719568995]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Frame" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat" unique_id=1025426324]
+custom_minimum_size = Vector2(112, 112)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("15_7nj14")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat/Frame" unique_id=1980108157]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 104.0
+offset_bottom = 98.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("16_a2dag")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="VBoxContainer" parent="Margin/Page/Teams/Indians/Column/Seat" unique_id=921050848]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Indians/Column/Seat/Name" unique_id=1231896601]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Noor"
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Indians/Column/Seat/Name" unique_id=1562300014]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 24
+text = "The Rider"
+
+[node name="State" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat" unique_id=910940263]
+modulate = Color(1, 0.8235294, 0.34117648, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_8ai4i")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Seat2" type="HBoxContainer" parent="Margin/Page/Teams/Indians/Column" unique_id=309316823]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Frame" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat2" unique_id=283414352]
+custom_minimum_size = Vector2(112, 112)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("15_7nj14")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat2/Frame" unique_id=1156469865]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 104.0
+offset_bottom = 98.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("17_cwb6n")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="VBoxContainer" parent="Margin/Page/Teams/Indians/Column/Seat2" unique_id=1766787165]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Indians/Column/Seat2/Name" unique_id=828873551]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Sam"
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Indians/Column/Seat2/Name" unique_id=2051804120]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 24
+text = "The Archer"
+
+[node name="State" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat2" unique_id=1711203781]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("18_gywgy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Seat3" type="HBoxContainer" parent="Margin/Page/Teams/Indians/Column" unique_id=1645034687]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Frame" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat3" unique_id=501684208]
+custom_minimum_size = Vector2(112, 112)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("15_7nj14")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat3/Frame" unique_id=1968045075]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 104.0
+offset_bottom = 98.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("19_g1g1v")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="VBoxContainer" parent="Margin/Page/Teams/Indians/Column/Seat3" unique_id=25590489]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Indians/Column/Seat3/Name" unique_id=2127074853]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Bot"
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Indians/Column/Seat3/Name" unique_id=2072998817]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 24
+text = "The Herder"
+
+[node name="State" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat3" unique_id=335630113]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("12_jlsbl")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Seat4" type="HBoxContainer" parent="Margin/Page/Teams/Indians/Column" unique_id=165295438]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Frame" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Seat4" unique_id=698010370]
+custom_minimum_size = Vector2(112, 112)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("13_bdb6d")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="VBoxContainer" parent="Margin/Page/Teams/Indians/Column/Seat4" unique_id=2031549829]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Indians/Column/Seat4/Name" unique_id=1580322092]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Open seat"
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Indians/Column/Seat4/Name" unique_id=1139065228]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 24
+text = "Press a button to join"
+
+[node name="HostRules" type="PanelContainer" parent="Margin/Page/Teams" unique_id=61561701]
+custom_minimum_size = Vector2(520, 0)
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Teams/HostRules" unique_id=1282985439]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/HostRules/Column" unique_id=784937405]
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+text = "Match rules"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Teams/HostRules/Column" unique_id=1948134446]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/HostRules/Column/Row" unique_id=241005673]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Team size"
+
+[node name="TeamSize" type="OptionButton" parent="Margin/Page/Teams/HostRules/Column/Row" unique_id=451579931]
+layout_mode = 2
+selected = 1
+item_count = 3
+popup/item_0/text = "2 against 2"
+popup/item_0/id = 0
+popup/item_1/text = "3 against 3"
+popup/item_1/id = 1
+popup/item_2/text = "4 against 4"
+popup/item_2/id = 2
+
+[node name="Row2" type="HBoxContainer" parent="Margin/Page/Teams/HostRules/Column" unique_id=157469946]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/HostRules/Column/Row2" unique_id=1992662037]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Rounds"
+
+[node name="Rounds" type="OptionButton" parent="Margin/Page/Teams/HostRules/Column/Row2" unique_id=1585030844]
+layout_mode = 2
+selected = 1
+item_count = 3
+popup/item_0/text = "5 rounds"
+popup/item_0/id = 0
+popup/item_1/text = "7 rounds"
+popup/item_1/id = 1
+popup/item_2/text = "9 rounds"
+popup/item_2/id = 2
+
+[node name="Items" type="CheckButton" parent="Margin/Page/Teams/HostRules/Column" unique_id=91372949]
+layout_mode = 2
+button_pressed = true
+text = "Items"
+
+[node name="RandomEvents" type="CheckButton" parent="Margin/Page/Teams/HostRules/Column" unique_id=583452437]
+layout_mode = 2
+button_pressed = true
+text = "Random events"
+
+[node name="BotsFillEmptySeats" type="CheckButton" parent="Margin/Page/Teams/HostRules/Column" unique_id=950666508]
+layout_mode = 2
+button_pressed = true
+text = "Bots fill empty seats"
+
+[node name="SpectatorsCanVote" type="CheckButton" parent="Margin/Page/Teams/HostRules/Column" unique_id=84227398]
+layout_mode = 2
+text = "Spectators can vote"
+
+[node name="Footer" type="HBoxContainer" parent="Margin/Page" unique_id=294444539]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="SwapSidesButton" type="Button" parent="Margin/Page/Footer" unique_id=969590363]
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+text = "Swap sides"
+icon = ExtResource("20_7qj1u")
+
+[node name="PickACharacterButton" type="Button" parent="Margin/Page/Footer" unique_id=664141912]
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+text = "Pick a character"
+icon = ExtResource("21_yn6x7")
+
+[node name="ReadyButton" type="Button" parent="Margin/Page/Footer" unique_id=1262285230]
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "I’m ready"
+icon = ExtResource("9_8ai4i")

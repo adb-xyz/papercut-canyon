@@ -1,0 +1,21 @@
+[gd_resource type="Environment" format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_sky.gdshader" id="1_1d6ai"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7dprj"]
+shader = ExtResource("1_1d6ai")
+shader_parameter/top_color = Color(0.8509804, 0.32941177, 0.22745098, 1)
+shader_parameter/horizon_color = Color(1, 0.7529412, 0.41568628, 1)
+shader_parameter/low = null
+shader_parameter/high = null
+
+[sub_resource type="Sky" id="Sky_2fk8x"]
+sky_material = SubResource("ShaderMaterial_7dprj")
+
+[resource]
+resource_name = "Blood-orange sunset"
+background_mode = 2
+sky = SubResource("Sky_2fk8x")
+ambient_light_source = 2
+ambient_light_color = Color(0.8509804, 0.6039216, 0.5254902, 1)
+ambient_light_energy = 0.3590683

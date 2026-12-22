@@ -1,0 +1,443 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_33l8v"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/high_noon.png" id="2_sw2r6"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_cm6i2"]
+[ext_resource type="Texture2D" path="res://ui/panels/wanted_poster.png" id="4_nmvpf"]
+[ext_resource type="Texture2D" path="res://ui/portraits/sheriff_cheer.png" id="5_f7nts"]
+[ext_resource type="Texture2D" path="res://ui/portraits/wrangler_cheer.png" id="6_iqyx4"]
+[ext_resource type="Texture2D" path="res://ui/portraits/prospector_cheer.png" id="7_vcjgy"]
+[ext_resource type="Texture2D" path="res://ui/portraits/engineer_cheer.png" id="8_kmu80"]
+[ext_resource type="Texture2D" path="res://ui/portraits/rider_cheer.png" id="9_v43yk"]
+[ext_resource type="Texture2D" path="res://ui/portraits/archer_cheer.png" id="10_kdhjs"]
+[ext_resource type="Texture2D" path="res://ui/portraits/scout_cheer.png" id="11_6boy5"]
+[ext_resource type="Texture2D" path="res://ui/portraits/herder_cheer.png" id="12_u4l7x"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/swap.png" id="13_uh6mp"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/back.png" id="14_lox78"]
+
+[node name="Awards" type="Control" unique_id=1265589078]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_33l8v")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=1658906653]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_sw2r6")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=968807627]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_cm6i2")
+expand_mode = 1
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=751330570]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="Page" type="VBoxContainer" parent="Margin" unique_id=1079081784]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page" unique_id=1655296106]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"LightTitleLabel"
+text = "Cowboys win the match"
+horizontal_alignment = 1
+
+[node name="Posters" type="GridContainer" parent="Margin/Page" unique_id=1195444080]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 28
+theme_override_constants/v_separation = 8
+columns = 4
+
+[node name="SheriffPoster" type="TextureRect" parent="Margin/Page/Posters" unique_id=1268560892]
+custom_minimum_size = Vector2(284, 378)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_nmvpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Posters/SheriffPoster" unique_id=1806426629]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 84.0
+offset_right = 227.0
+offset_bottom = 254.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_f7nts")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" type="Label" parent="Margin/Page/Posters/SheriffPoster" unique_id=1727245663]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 260.0
+offset_right = 257.0
+offset_bottom = 294.0
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Dana"
+horizontal_alignment = 1
+
+[node name="Award" type="Label" parent="Margin/Page/Posters/SheriffPoster" unique_id=273777316]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 293.0
+offset_right = 252.0
+offset_bottom = 347.0
+theme_type_variation = &"SmallLabel"
+theme_override_font_sizes/font_size = 21
+text = "Longest lasso throw"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="WranglerPoster" type="TextureRect" parent="Margin/Page/Posters" unique_id=1260561442]
+custom_minimum_size = Vector2(284, 378)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_nmvpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Posters/WranglerPoster" unique_id=1890248323]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 84.0
+offset_right = 227.0
+offset_bottom = 254.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_iqyx4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" type="Label" parent="Margin/Page/Posters/WranglerPoster" unique_id=2052094168]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 260.0
+offset_right = 257.0
+offset_bottom = 294.0
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Milo"
+horizontal_alignment = 1
+
+[node name="Award" type="Label" parent="Margin/Page/Posters/WranglerPoster" unique_id=31378288]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 293.0
+offset_right = 252.0
+offset_bottom = 347.0
+theme_type_variation = &"SmallLabel"
+theme_override_font_sizes/font_size = 21
+text = "Most wagons saved"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ProspectorPoster" type="TextureRect" parent="Margin/Page/Posters" unique_id=1712021147]
+custom_minimum_size = Vector2(284, 378)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_nmvpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Posters/ProspectorPoster" unique_id=352562767]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 84.0
+offset_right = 227.0
+offset_bottom = 254.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_vcjgy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" type="Label" parent="Margin/Page/Posters/ProspectorPoster" unique_id=1544222791]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 260.0
+offset_right = 257.0
+offset_bottom = 294.0
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Ash"
+horizontal_alignment = 1
+
+[node name="Award" type="Label" parent="Margin/Page/Posters/ProspectorPoster" unique_id=240883878]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 293.0
+offset_right = 252.0
+offset_bottom = 347.0
+theme_type_variation = &"SmallLabel"
+theme_override_font_sizes/font_size = 21
+text = "Biggest blast"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="EngineerPoster" type="TextureRect" parent="Margin/Page/Posters" unique_id=1272028850]
+custom_minimum_size = Vector2(284, 378)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_nmvpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Posters/EngineerPoster" unique_id=1990703994]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 84.0
+offset_right = 227.0
+offset_bottom = 254.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_kmu80")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" type="Label" parent="Margin/Page/Posters/EngineerPoster" unique_id=1145940570]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 260.0
+offset_right = 257.0
+offset_bottom = 294.0
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Bot"
+horizontal_alignment = 1
+
+[node name="Award" type="Label" parent="Margin/Page/Posters/EngineerPoster" unique_id=791996569]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 293.0
+offset_right = 252.0
+offset_bottom = 347.0
+theme_type_variation = &"SmallLabel"
+theme_override_font_sizes/font_size = 21
+text = "Slipperiest slick"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="RiderPoster" type="TextureRect" parent="Margin/Page/Posters" unique_id=918081562]
+custom_minimum_size = Vector2(284, 378)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_nmvpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Posters/RiderPoster" unique_id=935420047]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 84.0
+offset_right = 227.0
+offset_bottom = 254.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_v43yk")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" type="Label" parent="Margin/Page/Posters/RiderPoster" unique_id=1438267448]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 260.0
+offset_right = 257.0
+offset_bottom = 294.0
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Noor"
+horizontal_alignment = 1
+
+[node name="Award" type="Label" parent="Margin/Page/Posters/RiderPoster" unique_id=1930456125]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 293.0
+offset_right = 252.0
+offset_bottom = 347.0
+theme_type_variation = &"SmallLabel"
+theme_override_font_sizes/font_size = 21
+text = "Most horses stolen"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ArcherPoster" type="TextureRect" parent="Margin/Page/Posters" unique_id=1833594797]
+custom_minimum_size = Vector2(284, 378)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_nmvpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Posters/ArcherPoster" unique_id=1307739774]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 84.0
+offset_right = 227.0
+offset_bottom = 254.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("10_kdhjs")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" type="Label" parent="Margin/Page/Posters/ArcherPoster" unique_id=759905985]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 260.0
+offset_right = 257.0
+offset_bottom = 294.0
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Sam"
+horizontal_alignment = 1
+
+[node name="Award" type="Label" parent="Margin/Page/Posters/ArcherPoster" unique_id=1125278854]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 293.0
+offset_right = 252.0
+offset_bottom = 347.0
+theme_type_variation = &"SmallLabel"
+theme_override_font_sizes/font_size = 21
+text = "Straightest shot"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ScoutPoster" type="TextureRect" parent="Margin/Page/Posters" unique_id=1172615522]
+custom_minimum_size = Vector2(284, 378)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_nmvpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Posters/ScoutPoster" unique_id=1637316275]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 84.0
+offset_right = 227.0
+offset_bottom = 254.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("11_6boy5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" type="Label" parent="Margin/Page/Posters/ScoutPoster" unique_id=559095835]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 260.0
+offset_right = 257.0
+offset_bottom = 294.0
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Kit"
+horizontal_alignment = 1
+
+[node name="Award" type="Label" parent="Margin/Page/Posters/ScoutPoster" unique_id=1912244715]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 293.0
+offset_right = 252.0
+offset_bottom = 347.0
+theme_type_variation = &"SmallLabel"
+theme_override_font_sizes/font_size = 21
+text = "Best disappearing act"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="HerderPoster" type="TextureRect" parent="Margin/Page/Posters" unique_id=1597572436]
+custom_minimum_size = Vector2(284, 378)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_nmvpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Page/Posters/HerderPoster" unique_id=914770634]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 84.0
+offset_right = 227.0
+offset_bottom = 254.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("12_u4l7x")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" type="Label" parent="Margin/Page/Posters/HerderPoster" unique_id=978559196]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 260.0
+offset_right = 257.0
+offset_bottom = 294.0
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Bot"
+horizontal_alignment = 1
+
+[node name="Award" type="Label" parent="Margin/Page/Posters/HerderPoster" unique_id=695669123]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 293.0
+offset_right = 252.0
+offset_bottom = 347.0
+theme_type_variation = &"SmallLabel"
+theme_override_font_sizes/font_size = 21
+text = "Loudest herd"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Footer" type="HBoxContainer" parent="Margin/Page" unique_id=1537223904]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Rematch,SwapSidesButton" type="Button" parent="Margin/Page/Footer" unique_id=569767598]
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "Rematch, swap sides"
+icon = ExtResource("13_uh6mp")
+
+[node name="BackToLobbyButton" type="Button" parent="Margin/Page/Footer" unique_id=1052689677]
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+text = "Back to lobby"
+icon = ExtResource("14_lox78")

@@ -1,0 +1,424 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_u8hj2"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/gold_rush.png" id="2_21f0f"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_morbf"]
+[ext_resource type="Texture2D" path="res://ui/portraits/sheriff_dizzy.png" id="4_y03c5"]
+[ext_resource type="Texture2D" path="res://ui/portraits/wrangler_dizzy.png" id="5_og3cm"]
+[ext_resource type="Texture2D" path="res://ui/portraits/prospector_dizzy.png" id="6_nv08r"]
+[ext_resource type="Texture2D" path="res://ui/portraits/engineer_dizzy.png" id="7_hs1bd"]
+[ext_resource type="Texture2D" path="res://ui/hud/star_full.png" id="8_cxj17"]
+[ext_resource type="Texture2D" path="res://ui/hud/star_empty.png" id="9_42kom"]
+[ext_resource type="Texture2D" path="res://ui/portraits/rider_cheer.png" id="10_ek5mr"]
+[ext_resource type="Texture2D" path="res://ui/portraits/archer_cheer.png" id="11_tnhmy"]
+[ext_resource type="Texture2D" path="res://ui/portraits/scout_cheer.png" id="12_7b47r"]
+[ext_resource type="Texture2D" path="res://ui/portraits/herder_cheer.png" id="13_quwx4"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/play.png" id="14_e7h54"]
+
+[node name="RoundResult" type="Control" unique_id=133674724]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_u8hj2")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=2114896939]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_21f0f")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=672437489]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_morbf")
+expand_mode = 1
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=399284751]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 56
+
+[node name="Page" type="VBoxContainer" parent="Margin" unique_id=1924291702]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Banner" type="PanelContainer" parent="Margin/Page" unique_id=118693478]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"RibbonPanel"
+
+[node name="Text" type="Label" parent="Margin/Page/Banner" unique_id=1660353802]
+layout_mode = 2
+theme_type_variation = &"LightTitleLabel"
+theme_override_font_sizes/font_size = 60
+text = "Indians win Gold Rush"
+horizontal_alignment = 1
+
+[node name="Teams" type="HBoxContainer" parent="Margin/Page" unique_id=3568326]
+layout_mode = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="Cowboys" type="PanelContainer" parent="Margin/Page/Teams" unique_id=736547328]
+layout_mode = 2
+theme_type_variation = &"CowboyPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Teams/Cowboys" unique_id=1601870753]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Cowboys/Column" unique_id=1258304851]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+text = "Cowboys"
+horizontal_alignment = 1
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Teams/Cowboys/Column" unique_id=880231693]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="SheriffDizzy" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Row" unique_id=1137259465]
+custom_minimum_size = Vector2(170, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_y03c5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WranglerDizzy" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Row" unique_id=872285587]
+custom_minimum_size = Vector2(170, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_og3cm")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ProspectorDizzy" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Row" unique_id=941154668]
+custom_minimum_size = Vector2(170, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_nv08r")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="EngineerDizzy" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Row" unique_id=958014190]
+custom_minimum_size = Vector2(170, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_hs1bd")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Stars" type="HBoxContainer" parent="Margin/Page/Teams/Cowboys/Column" unique_id=1073041177]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="StarFull" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=1492837869]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull2" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=383610414]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull3" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=1965924757]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull4" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=1156318242]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull5" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=217117943]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull6" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=469517093]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=736765786]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty2" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=702387412]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty3" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=829680739]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty4" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=1919991821]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty5" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=646824898]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty6" type="TextureRect" parent="Margin/Page/Teams/Cowboys/Column/Stars" unique_id=2077201224]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Cowboys/Column" unique_id=947402945]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "No stars this round"
+horizontal_alignment = 1
+
+[node name="Indians" type="PanelContainer" parent="Margin/Page/Teams" unique_id=802343835]
+layout_mode = 2
+theme_type_variation = &"IndianPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Teams/Indians" unique_id=1504496924]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Text" type="Label" parent="Margin/Page/Teams/Indians/Column" unique_id=1605095601]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+text = "Indians"
+horizontal_alignment = 1
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Teams/Indians/Column" unique_id=1862252086]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="RiderCheer" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Row" unique_id=2132978322]
+custom_minimum_size = Vector2(170, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("10_ek5mr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArcherCheer" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Row" unique_id=1686592382]
+custom_minimum_size = Vector2(170, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("11_tnhmy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ScoutCheer" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Row" unique_id=2048340270]
+custom_minimum_size = Vector2(170, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("12_7b47r")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HerderCheer" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Row" unique_id=125323627]
+custom_minimum_size = Vector2(170, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("13_quwx4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Stars" type="HBoxContainer" parent="Margin/Page/Teams/Indians/Column" unique_id=1430305275]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="StarFull" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1126586521]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull2" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1008074147]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull3" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1919234583]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull4" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1615624803]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull5" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1861733625]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull6" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=214227123]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull7" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1199539643]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull8" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=2105737211]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarFull9" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1094791503]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_cxj17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1186876404]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty2" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=2030092520]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarEmpty3" type="TextureRect" parent="Margin/Page/Teams/Indians/Column/Stars" unique_id=1070504801]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_42kom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/Teams/Indians/Column" unique_id=2143978066]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "3 stars earned"
+horizontal_alignment = 1
+
+[node name="NextRoundButton" type="Button" parent="Margin/Page" unique_id=1133809941]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"PrimaryButton"
+text = "Next round"
+icon = ExtResource("14_e7h54")

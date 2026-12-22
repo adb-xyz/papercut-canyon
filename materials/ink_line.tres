@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/ink_line.gdshader" id="1"]
+
+[resource]
+resource_name = "ink line"
+shader = ExtResource("1")
+shader_parameter/ink = Color(0.17, 0.114, 0.078, 1)
+shader_parameter/width = 1.1

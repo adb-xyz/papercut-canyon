@@ -1,0 +1,21 @@
+[gd_resource type="Environment" format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_sky.gdshader" id="1_6jp2x"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sm0ml"]
+shader = ExtResource("1_6jp2x")
+shader_parameter/top_color = Color(0.13725491, 0.16470589, 0.33333334, 1)
+shader_parameter/horizon_color = Color(0.30588236, 0.2901961, 0.5254902, 1)
+shader_parameter/low = null
+shader_parameter/high = null
+
+[sub_resource type="Sky" id="Sky_xjkq3"]
+sky_material = SubResource("ShaderMaterial_sm0ml")
+
+[resource]
+resource_name = "Campfire night"
+background_mode = 2
+sky = SubResource("Sky_xjkq3")
+ambient_light_source = 2
+ambient_light_color = Color(0.43529412, 0.4627451, 0.7019608, 1)
+ambient_light_energy = 0.5

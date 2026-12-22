@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_toon.gdshader" id="1"]
+[ext_resource type="Material" path="res://materials/ink_line.tres" id="2"]
+
+[resource]
+resource_name = "6f4520"
+next_pass = ExtResource("2")
+shader = ExtResource("1")
+shader_parameter/paper_color = Color(0.4353, 0.2706, 0.1255, 1)
+shader_parameter/grain = 0.07

@@ -1,0 +1,515 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_f7bf5"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/canyon_run.png" id="2_hfauo"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_tc3l7"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/back.png" id="4_cln15"]
+[ext_resource type="Texture2D" path="res://ui/portraits/sheriff_full.png" id="5_l11hx"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_stand_off.png" id="6_3g3vp"]
+[ext_resource type="Texture2D" path="res://ui/portraits/wrangler_full.png" id="7_6q0sn"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_wide_loop.png" id="8_pvcao"]
+[ext_resource type="Texture2D" path="res://ui/portraits/prospector_full.png" id="9_maoh0"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_dynamite.png" id="10_emiid"]
+[ext_resource type="Texture2D" path="res://ui/portraits/engineer_full.png" id="11_k11l4"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_oil_slick.png" id="12_yhbgv"]
+[ext_resource type="Texture2D" path="res://ui/portraits/rider_full.png" id="13_lp5xx"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_gallop.png" id="14_wesxf"]
+[ext_resource type="Texture2D" path="res://ui/portraits/archer_full.png" id="15_oueqg"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_long_shot.png" id="16_hp3k0"]
+[ext_resource type="Texture2D" path="res://ui/portraits/scout_full.png" id="17_0eahn"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_decoy.png" id="18_jmgvl"]
+[ext_resource type="Texture2D" path="res://ui/portraits/herder_full.png" id="19_mcayv"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_bison_call.png" id="20_aagk0"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_stick_l.png" id="21_jyfjy"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_a.png" id="22_emg4p"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_b.png" id="23_p1ftc"]
+
+[node name="CharacterSelect" type="Control" unique_id=943493305]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_f7bf5")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=620748698]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_hfauo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=1622320654]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_tc3l7")
+expand_mode = 1
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=1434470288]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 56
+
+[node name="Page" type="VBoxContainer" parent="Margin" unique_id=1402616781]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Header" type="HBoxContainer" parent="Margin/Page" unique_id=132161320]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="BackButton" type="Button" parent="Margin/Page/Header" unique_id=850291003]
+layout_mode = 2
+size_flags_vertical = 4
+theme_type_variation = &"IconButton"
+icon = ExtResource("4_cln15")
+
+[node name="Text" type="Label" parent="Margin/Page/Header" unique_id=476347010]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"LightTitleLabel"
+text = "Pick your character"
+
+[node name="CowboyRow" type="HBoxContainer" parent="Margin/Page" unique_id=455749780]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="Sheriff" type="PanelContainer" parent="Margin/Page/CowboyRow" unique_id=806024816]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"CowboyPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/CowboyRow/Sheriff" unique_id=1008087832]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SheriffFull" type="TextureRect" parent="Margin/Page/CowboyRow/Sheriff/Row" unique_id=74483495]
+custom_minimum_size = Vector2(168, 290)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_l11hx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/CowboyRow/Sheriff/Row" unique_id=1347192974]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/CowboyRow/Sheriff/Row/Column" unique_id=1191051163]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Sheriff"
+
+[node name="SkillStandOff" type="TextureRect" parent="Margin/Page/CowboyRow/Sheriff/Row/Column" unique_id=1085369314]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("6_3g3vp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/CowboyRow/Sheriff/Row/Column" unique_id=293908548]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Stand-off"
+
+[node name="Text3" type="Label" parent="Margin/Page/CowboyRow/Sheriff/Row/Column" unique_id=1960225094]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 22
+text = "Taken by Dana"
+
+[node name="Wrangler" type="PanelContainer" parent="Margin/Page/CowboyRow" unique_id=666451395]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"CowboyPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/CowboyRow/Wrangler" unique_id=2009925111]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="WranglerFull" type="TextureRect" parent="Margin/Page/CowboyRow/Wrangler/Row" unique_id=497633869]
+custom_minimum_size = Vector2(168, 290)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_6q0sn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/CowboyRow/Wrangler/Row" unique_id=1662282719]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/CowboyRow/Wrangler/Row/Column" unique_id=1485972944]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Wrangler"
+
+[node name="SkillWideLoop" type="TextureRect" parent="Margin/Page/CowboyRow/Wrangler/Row/Column" unique_id=486165948]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("8_pvcao")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/CowboyRow/Wrangler/Row/Column" unique_id=1584419228]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Wide loop"
+
+[node name="Text3" type="Label" parent="Margin/Page/CowboyRow/Wrangler/Row/Column" unique_id=615149652]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 22
+text = "Taken by Milo"
+
+[node name="Prospector" type="PanelContainer" parent="Margin/Page/CowboyRow" unique_id=1157718778]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"CowboyPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/CowboyRow/Prospector" unique_id=1376960241]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ProspectorFull" type="TextureRect" parent="Margin/Page/CowboyRow/Prospector/Row" unique_id=1724833828]
+custom_minimum_size = Vector2(168, 290)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_maoh0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/CowboyRow/Prospector/Row" unique_id=907183342]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/CowboyRow/Prospector/Row/Column" unique_id=326406281]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Prospector"
+
+[node name="SkillDynamite" type="TextureRect" parent="Margin/Page/CowboyRow/Prospector/Row/Column" unique_id=1538266317]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("10_emiid")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/CowboyRow/Prospector/Row/Column" unique_id=1589631124]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Dynamite"
+
+[node name="Engineer" type="PanelContainer" parent="Margin/Page/CowboyRow" unique_id=1650508174]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"CowboyPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/CowboyRow/Engineer" unique_id=1060568204]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="EngineerFull" type="TextureRect" parent="Margin/Page/CowboyRow/Engineer/Row" unique_id=1969865121]
+custom_minimum_size = Vector2(168, 290)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("11_k11l4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/CowboyRow/Engineer/Row" unique_id=2109413513]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/CowboyRow/Engineer/Row/Column" unique_id=558594139]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Engineer"
+
+[node name="SkillOilSlick" type="TextureRect" parent="Margin/Page/CowboyRow/Engineer/Row/Column" unique_id=1089429755]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("12_yhbgv")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/CowboyRow/Engineer/Row/Column" unique_id=1099522135]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Oil slick"
+
+[node name="IndianRow" type="HBoxContainer" parent="Margin/Page" unique_id=167578332]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="Rider" type="PanelContainer" parent="Margin/Page/IndianRow" unique_id=114820631]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"IndianPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/IndianRow/Rider" unique_id=2126419212]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="RiderFull" type="TextureRect" parent="Margin/Page/IndianRow/Rider/Row" unique_id=1089767554]
+custom_minimum_size = Vector2(168, 290)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("13_lp5xx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/IndianRow/Rider/Row" unique_id=2076751643]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/IndianRow/Rider/Row/Column" unique_id=606554015]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Rider"
+
+[node name="SkillGallop" type="TextureRect" parent="Margin/Page/IndianRow/Rider/Row/Column" unique_id=1297890636]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("14_wesxf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/IndianRow/Rider/Row/Column" unique_id=1224519600]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Gallop"
+
+[node name="Text3" type="Label" parent="Margin/Page/IndianRow/Rider/Row/Column" unique_id=817638494]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+theme_override_font_sizes/font_size = 22
+text = "Taken by Noor"
+
+[node name="Archer" type="PanelContainer" parent="Margin/Page/IndianRow" unique_id=627839245]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"IndianPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/IndianRow/Archer" unique_id=1638365931]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ArcherFull" type="TextureRect" parent="Margin/Page/IndianRow/Archer/Row" unique_id=1744391915]
+custom_minimum_size = Vector2(168, 290)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("15_oueqg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/IndianRow/Archer/Row" unique_id=1040559541]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/IndianRow/Archer/Row/Column" unique_id=108329957]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Archer"
+
+[node name="SkillLongShot" type="TextureRect" parent="Margin/Page/IndianRow/Archer/Row/Column" unique_id=410228220]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("16_hp3k0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/IndianRow/Archer/Row/Column" unique_id=139064233]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Long shot"
+
+[node name="Scout" type="PanelContainer" parent="Margin/Page/IndianRow" unique_id=2052265835]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"IndianPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/IndianRow/Scout" unique_id=516169307]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ScoutFull" type="TextureRect" parent="Margin/Page/IndianRow/Scout/Row" unique_id=1211597048]
+custom_minimum_size = Vector2(168, 290)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("17_0eahn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/IndianRow/Scout/Row" unique_id=1577237688]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/IndianRow/Scout/Row/Column" unique_id=91267002]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Scout"
+
+[node name="SkillDecoy" type="TextureRect" parent="Margin/Page/IndianRow/Scout/Row/Column" unique_id=452319902]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("18_jmgvl")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/IndianRow/Scout/Row/Column" unique_id=1681493582]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Decoy"
+
+[node name="Herder" type="PanelContainer" parent="Margin/Page/IndianRow" unique_id=623312976]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"IndianPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/IndianRow/Herder" unique_id=955225133]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HerderFull" type="TextureRect" parent="Margin/Page/IndianRow/Herder/Row" unique_id=1762012756]
+custom_minimum_size = Vector2(168, 290)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("19_mcayv")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/IndianRow/Herder/Row" unique_id=2053287965]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/IndianRow/Herder/Row/Column" unique_id=1822156819]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 28
+text = "Herder"
+
+[node name="SkillBisonCall" type="TextureRect" parent="Margin/Page/IndianRow/Herder/Row/Column" unique_id=1170929002]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("20_aagk0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text2" type="Label" parent="Margin/Page/IndianRow/Herder/Row/Column" unique_id=366395933]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Bison call"
+
+[node name="Prompts" type="HBoxContainer" parent="Margin/Page" unique_id=1245036828]
+layout_mode = 2
+theme_override_constants/separation = 40
+alignment = 1
+
+[node name="Prompt" type="HBoxContainer" parent="Margin/Page/Prompts" unique_id=1086447864]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PadStickL" type="TextureRect" parent="Margin/Page/Prompts/Prompt" unique_id=934188032]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("21_jyfjy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Prompts/Prompt" unique_id=1460120258]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Choose"
+
+[node name="Prompt2" type="HBoxContainer" parent="Margin/Page/Prompts" unique_id=164746692]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PadA" type="TextureRect" parent="Margin/Page/Prompts/Prompt2" unique_id=863777560]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("22_emg4p")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Prompts/Prompt2" unique_id=1034257036]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Confirm"
+
+[node name="Prompt3" type="HBoxContainer" parent="Margin/Page/Prompts" unique_id=550335179]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PadB" type="TextureRect" parent="Margin/Page/Prompts/Prompt3" unique_id=1043329062]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("23_p1ftc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Prompts/Prompt3" unique_id=312808954]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "Back"

@@ -1,0 +1,644 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_1fcpo"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/showdown.png" id="2_3xc5p"]
+[ext_resource type="Texture2D" path="res://ui/hud/marker_cowboy.png" id="3_pt5ln"]
+[ext_resource type="Texture2D" path="res://ui/hud/star_full.png" id="4_ywtwe"]
+[ext_resource type="Texture2D" path="res://ui/hud/timer.png" id="5_pci3g"]
+[ext_resource type="Texture2D" path="res://ui/hud/marker_indian.png" id="6_at501"]
+[ext_resource type="Texture2D" path="res://ui/icons/event_tumbleweeds.png" id="7_2ufpn"]
+[ext_resource type="Texture2D" path="res://ui/hud/seat_cowboy.png" id="8_wcqy0"]
+[ext_resource type="Texture2D" path="res://ui/portraits/sheriff_neutral.png" id="9_oa1v3"]
+[ext_resource type="Texture2D" path="res://ui/hud/cooldown_back.png" id="10_phuwk"]
+[ext_resource type="Texture2D" path="res://ui/hud/cooldown_ring.png" id="11_lncov"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_stand_off.png" id="12_0doq3"]
+[ext_resource type="Texture2D" path="res://ui/portraits/wrangler_neutral.png" id="13_u4ef4"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_wide_loop.png" id="14_hx0ap"]
+[ext_resource type="Texture2D" path="res://ui/icons/item_custard_pie.png" id="15_06xx4"]
+[ext_resource type="Texture2D" path="res://ui/portraits/prospector_dizzy.png" id="16_iq8k0"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_dynamite.png" id="17_drp0g"]
+[ext_resource type="Texture2D" path="res://ui/hud/knockout_badge.png" id="18_6ussd"]
+[ext_resource type="Texture2D" path="res://ui/portraits/engineer_neutral.png" id="19_t7bab"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_oil_slick.png" id="20_l20hd"]
+[ext_resource type="Texture2D" path="res://ui/hud/seat_indian.png" id="21_p3xam"]
+[ext_resource type="Texture2D" path="res://ui/portraits/rider_neutral.png" id="22_fpxt4"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_gallop.png" id="23_ivh6f"]
+[ext_resource type="Texture2D" path="res://ui/portraits/archer_neutral.png" id="24_2psis"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_long_shot.png" id="25_rn1jt"]
+[ext_resource type="Texture2D" path="res://ui/icons/item_horseshoe.png" id="26_w2sro"]
+[ext_resource type="Texture2D" path="res://ui/portraits/scout_neutral.png" id="27_pbe4d"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_decoy.png" id="28_laln8"]
+[ext_resource type="Texture2D" path="res://ui/portraits/herder_neutral.png" id="29_s5xmu"]
+[ext_resource type="Texture2D" path="res://ui/icons/skill_bison_call.png" id="30_w3crs"]
+
+[node name="Hud" type="Control" unique_id=1776425505]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_1fcpo")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=789880730]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_3xc5p")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=1126085178]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="Layout" type="VBoxContainer" parent="Margin" unique_id=1509837957]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Top" type="HBoxContainer" parent="Margin/Layout" unique_id=843891352]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Cowboys" type="PanelContainer" parent="Margin/Layout/Top" unique_id=937778971]
+layout_mode = 2
+size_flags_vertical = 0
+theme_type_variation = &"CowboyPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Layout/Top/Cowboys" unique_id=1303450743]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MarkerCowboy" type="TextureRect" parent="Margin/Layout/Top/Cowboys/Row" unique_id=585051201]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_pt5ln")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Layout/Top/Cowboys/Row" unique_id=2043019709]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Text" type="Label" parent="Margin/Layout/Top/Cowboys/Row/Column" unique_id=472038443]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 32
+text = "Cowboys"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Layout/Top/Cowboys/Row/Column" unique_id=349964429]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StarFull" type="TextureRect" parent="Margin/Layout/Top/Cowboys/Row/Column/Row" unique_id=759900391]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_ywtwe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Layout/Top/Cowboys/Row/Column/Row" unique_id=24373285]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "9"
+
+[node name="Text2" type="Label" parent="Margin/Layout/Top/Cowboys/Row/Column/Row" unique_id=1661136700]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "   Respawns 6"
+
+[node name="Gap" type="Control" parent="Margin/Layout/Top" unique_id=1626738524]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Timer" type="TextureRect" parent="Margin/Layout/Top" unique_id=1218552397]
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_pci3g")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Seconds" type="Label" parent="Margin/Layout/Top/Timer" unique_id=1432613381]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -8.0
+theme_type_variation = &"NumberLabel"
+text = "48"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Gap2" type="Control" parent="Margin/Layout/Top" unique_id=1485412336]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Indians" type="PanelContainer" parent="Margin/Layout/Top" unique_id=1827747494]
+layout_mode = 2
+size_flags_vertical = 0
+theme_type_variation = &"IndianPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Layout/Top/Indians" unique_id=156085284]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MarkerIndian" type="TextureRect" parent="Margin/Layout/Top/Indians/Row" unique_id=652341105]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_at501")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Layout/Top/Indians/Row" unique_id=1822064111]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Text" type="Label" parent="Margin/Layout/Top/Indians/Row/Column" unique_id=1420861047]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 32
+text = "Indians"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Layout/Top/Indians/Row/Column" unique_id=1548191004]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StarFull" type="TextureRect" parent="Margin/Layout/Top/Indians/Row/Column/Row" unique_id=545069853]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_ywtwe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Layout/Top/Indians/Row/Column/Row" unique_id=1133723904]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "9"
+
+[node name="Text2" type="Label" parent="Margin/Layout/Top/Indians/Row/Column/Row" unique_id=1658649537]
+layout_mode = 2
+theme_type_variation = &"LightLabel"
+text = "   Respawns 5"
+
+[node name="EventBanner" type="PanelContainer" parent="Margin/Layout" unique_id=176248274]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"RibbonPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Layout/EventBanner" unique_id=1831398283]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="EventTumbleweeds" type="TextureRect" parent="Margin/Layout/EventBanner/Row" unique_id=1641515028]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_2ufpn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Layout/EventBanner/Row" unique_id=1504038817]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 34
+text = "Tumbleweed wave!"
+
+[node name="PlayArea" type="Control" parent="Margin/Layout" unique_id=368950901]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Players" type="HBoxContainer" parent="Margin/Layout" unique_id=1969728255]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Sheriff" type="TextureRect" parent="Margin/Layout/Players" unique_id=1114053521]
+custom_minimum_size = Vector2(148, 148)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_wcqy0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Players/Sheriff" unique_id=606577264]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 136.0
+offset_bottom = 128.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_oa1v3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillCooldown" type="TextureProgressBar" parent="Margin/Layout/Players/Sheriff" unique_id=1731333558]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 82.0
+offset_right = 86.0
+offset_bottom = 82.0
+scale = Vector2(0.56, 0.56)
+value = 100.0
+fill_mode = 4
+texture_under = ExtResource("10_phuwk")
+texture_progress = ExtResource("11_lncov")
+
+[node name="Skill" type="TextureRect" parent="Margin/Layout/Players/Sheriff/SkillCooldown" unique_id=493672149]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 106.0
+offset_bottom = 102.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("12_0doq3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Wrangler" type="TextureRect" parent="Margin/Layout/Players" unique_id=934209199]
+custom_minimum_size = Vector2(148, 148)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_wcqy0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Players/Wrangler" unique_id=1895016982]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 136.0
+offset_bottom = 128.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("13_u4ef4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillCooldown" type="TextureProgressBar" parent="Margin/Layout/Players/Wrangler" unique_id=754035603]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 82.0
+offset_right = 86.0
+offset_bottom = 82.0
+scale = Vector2(0.56, 0.56)
+value = 60.0
+fill_mode = 4
+texture_under = ExtResource("10_phuwk")
+texture_progress = ExtResource("11_lncov")
+
+[node name="Skill" type="TextureRect" parent="Margin/Layout/Players/Wrangler/SkillCooldown" unique_id=1202549032]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 106.0
+offset_bottom = 102.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("14_hx0ap")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Item" type="TextureRect" parent="Margin/Layout/Players/Wrangler" unique_id=531558691]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 0
+offset_left = -6.0
+offset_top = 80.0
+offset_right = 60.0
+offset_bottom = 146.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("15_06xx4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Prospector" type="TextureRect" parent="Margin/Layout/Players" unique_id=540691815]
+custom_minimum_size = Vector2(148, 148)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_wcqy0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Players/Prospector" unique_id=545562697]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 136.0
+offset_bottom = 128.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("16_iq8k0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillCooldown" type="TextureProgressBar" parent="Margin/Layout/Players/Prospector" unique_id=126928020]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 82.0
+offset_right = 86.0
+offset_bottom = 82.0
+scale = Vector2(0.56, 0.56)
+fill_mode = 4
+texture_under = ExtResource("10_phuwk")
+texture_progress = ExtResource("11_lncov")
+
+[node name="Skill" type="TextureRect" parent="Margin/Layout/Players/Prospector/SkillCooldown" unique_id=747739938]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 106.0
+offset_bottom = 102.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("17_drp0g")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="KnockedOut" type="TextureRect" parent="Margin/Layout/Players/Prospector" unique_id=1035251761]
+custom_minimum_size = Vector2(72, 72)
+layout_mode = 0
+offset_left = -8.0
+offset_top = -14.0
+offset_right = 64.0
+offset_bottom = 58.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("18_6ussd")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Engineer" type="TextureRect" parent="Margin/Layout/Players" unique_id=627525457]
+custom_minimum_size = Vector2(148, 148)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_wcqy0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Players/Engineer" unique_id=813062245]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 136.0
+offset_bottom = 128.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("19_t7bab")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillCooldown" type="TextureProgressBar" parent="Margin/Layout/Players/Engineer" unique_id=1784748417]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 82.0
+offset_right = 86.0
+offset_bottom = 82.0
+scale = Vector2(0.56, 0.56)
+value = 100.0
+fill_mode = 4
+texture_under = ExtResource("10_phuwk")
+texture_progress = ExtResource("11_lncov")
+
+[node name="Skill" type="TextureRect" parent="Margin/Layout/Players/Engineer/SkillCooldown" unique_id=768065603]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 106.0
+offset_bottom = 102.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("20_l20hd")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Gap" type="Control" parent="Margin/Layout/Players" unique_id=1393572262]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+
+[node name="Rider" type="TextureRect" parent="Margin/Layout/Players" unique_id=1109605444]
+custom_minimum_size = Vector2(148, 148)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("21_p3xam")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Players/Rider" unique_id=1547998354]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 136.0
+offset_bottom = 128.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("22_fpxt4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillCooldown" type="TextureProgressBar" parent="Margin/Layout/Players/Rider" unique_id=1083992724]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 82.0
+offset_right = 86.0
+offset_bottom = 82.0
+scale = Vector2(0.56, 0.56)
+value = 35.0
+fill_mode = 4
+texture_under = ExtResource("10_phuwk")
+texture_progress = ExtResource("11_lncov")
+
+[node name="Skill" type="TextureRect" parent="Margin/Layout/Players/Rider/SkillCooldown" unique_id=457201336]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 106.0
+offset_bottom = 102.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("23_ivh6f")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Archer" type="TextureRect" parent="Margin/Layout/Players" unique_id=1618785161]
+custom_minimum_size = Vector2(148, 148)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("21_p3xam")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Players/Archer" unique_id=1363823677]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 136.0
+offset_bottom = 128.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("24_2psis")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillCooldown" type="TextureProgressBar" parent="Margin/Layout/Players/Archer" unique_id=1238796426]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 82.0
+offset_right = 86.0
+offset_bottom = 82.0
+scale = Vector2(0.56, 0.56)
+value = 100.0
+fill_mode = 4
+texture_under = ExtResource("10_phuwk")
+texture_progress = ExtResource("11_lncov")
+
+[node name="Skill" type="TextureRect" parent="Margin/Layout/Players/Archer/SkillCooldown" unique_id=1880839023]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 106.0
+offset_bottom = 102.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("25_rn1jt")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Item" type="TextureRect" parent="Margin/Layout/Players/Archer" unique_id=1628891221]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 0
+offset_left = -6.0
+offset_top = 80.0
+offset_right = 60.0
+offset_bottom = 146.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("26_w2sro")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Scout" type="TextureRect" parent="Margin/Layout/Players" unique_id=999256879]
+custom_minimum_size = Vector2(148, 148)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("21_p3xam")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Players/Scout" unique_id=147069550]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 136.0
+offset_bottom = 128.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("27_pbe4d")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillCooldown" type="TextureProgressBar" parent="Margin/Layout/Players/Scout" unique_id=1034064630]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 82.0
+offset_right = 86.0
+offset_bottom = 82.0
+scale = Vector2(0.56, 0.56)
+value = 80.0
+fill_mode = 4
+texture_under = ExtResource("10_phuwk")
+texture_progress = ExtResource("11_lncov")
+
+[node name="Skill" type="TextureRect" parent="Margin/Layout/Players/Scout/SkillCooldown" unique_id=1287049464]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 106.0
+offset_bottom = 102.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("28_laln8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Herder" type="TextureRect" parent="Margin/Layout/Players" unique_id=407041338]
+custom_minimum_size = Vector2(148, 148)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("21_p3xam")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Players/Herder" unique_id=1122553272]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 136.0
+offset_bottom = 128.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("29_s5xmu")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillCooldown" type="TextureProgressBar" parent="Margin/Layout/Players/Herder" unique_id=283590078]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 82.0
+offset_right = 86.0
+offset_bottom = 82.0
+scale = Vector2(0.56, 0.56)
+value = 100.0
+fill_mode = 4
+texture_under = ExtResource("10_phuwk")
+texture_progress = ExtResource("11_lncov")
+
+[node name="Skill" type="TextureRect" parent="Margin/Layout/Players/Herder/SkillCooldown" unique_id=58033746]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 106.0
+offset_bottom = 102.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("30_w3crs")
+expand_mode = 1
+stretch_mode = 5

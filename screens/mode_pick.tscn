@@ -1,0 +1,217 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_s667w"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/stampede.png" id="2_4h38s"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_27g58"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/horse_thieves.png" id="4_bs1qs"]
+[ext_resource type="Texture2D" path="res://ui/icons/mode_horse_thieves.png" id="5_ddiko"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/gold_rush.png" id="6_l8s6h"]
+[ext_resource type="Texture2D" path="res://ui/icons/mode_gold_rush.png" id="7_56rvs"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/train_raid.png" id="8_1pah8"]
+[ext_resource type="Texture2D" path="res://ui/icons/mode_train_raid.png" id="9_g7lnq"]
+
+[node name="ModePick" type="Control" unique_id=1868796014]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_s667w")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=1327564173]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_4h38s")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=1874848432]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_27g58")
+expand_mode = 1
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=2071255597]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 56
+
+[node name="Page" type="VBoxContainer" parent="Margin" unique_id=1517281290]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Banner" type="PanelContainer" parent="Margin/Page" unique_id=184215630]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"RibbonPanel"
+
+[node name="Text" type="Label" parent="Margin/Page/Banner" unique_id=1247710345]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+theme_override_font_sizes/font_size = 36
+text = "The Indians are behind, so they pick round 4"
+horizontal_alignment = 1
+
+[node name="Cards" type="HBoxContainer" parent="Margin/Page" unique_id=2057626323]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="HorseThieves" type="PanelContainer" parent="Margin/Page/Cards" unique_id=956449096]
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Cards/HorseThieves" unique_id=1040093135]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HorseThieves" type="TextureRect" parent="Margin/Page/Cards/HorseThieves/Column" unique_id=82929391]
+custom_minimum_size = Vector2(460, 259)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_bs1qs")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Cards/HorseThieves/Column" unique_id=998813983]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ModeHorseThieves" type="TextureRect" parent="Margin/Page/Cards/HorseThieves/Column/Row" unique_id=190902379]
+custom_minimum_size = Vector2(110, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_ddiko")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Cards/HorseThieves/Column/Row" unique_id=1105363199]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Cards/HorseThieves/Column/Row/Column" unique_id=2103348287]
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 38
+text = "Horse Thieves"
+
+[node name="Text2" type="Label" parent="Margin/Page/Cards/HorseThieves/Column/Row/Column" unique_id=1545660212]
+layout_mode = 2
+text = "Capture"
+
+[node name="PickButton" type="Button" parent="Margin/Page/Cards/HorseThieves/Column" unique_id=637705831]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"PaperButton"
+text = "Pick this"
+
+[node name="GoldRush" type="PanelContainer" parent="Margin/Page/Cards" unique_id=1276892891]
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Cards/GoldRush" unique_id=641170133]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="GoldRush" type="TextureRect" parent="Margin/Page/Cards/GoldRush/Column" unique_id=1700779929]
+custom_minimum_size = Vector2(460, 259)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_l8s6h")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Cards/GoldRush/Column" unique_id=984833265]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ModeGoldRush" type="TextureRect" parent="Margin/Page/Cards/GoldRush/Column/Row" unique_id=1777548283]
+custom_minimum_size = Vector2(110, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_56rvs")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Cards/GoldRush/Column/Row" unique_id=1328152401]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Cards/GoldRush/Column/Row/Column" unique_id=1523603948]
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 38
+text = "Gold Rush"
+
+[node name="Text2" type="Label" parent="Margin/Page/Cards/GoldRush/Column/Row/Column" unique_id=62932796]
+layout_mode = 2
+text = "Collect"
+
+[node name="PickButton" type="Button" parent="Margin/Page/Cards/GoldRush/Column" unique_id=74426232]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"IndianButton"
+text = "Pick this"
+
+[node name="TrainRaid" type="PanelContainer" parent="Margin/Page/Cards" unique_id=913860362]
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Cards/TrainRaid" unique_id=357534713]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TrainRaid" type="TextureRect" parent="Margin/Page/Cards/TrainRaid/Column" unique_id=1167484646]
+custom_minimum_size = Vector2(460, 259)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_1pah8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Cards/TrainRaid/Column" unique_id=567661583]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ModeTrainRaid" type="TextureRect" parent="Margin/Page/Cards/TrainRaid/Column/Row" unique_id=1326329044]
+custom_minimum_size = Vector2(110, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_g7lnq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Cards/TrainRaid/Column/Row" unique_id=1037837462]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Text" type="Label" parent="Margin/Page/Cards/TrainRaid/Column/Row/Column" unique_id=164012239]
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 38
+text = "Train Raid"
+
+[node name="Text2" type="Label" parent="Margin/Page/Cards/TrainRaid/Column/Row/Column" unique_id=888046643]
+layout_mode = 2
+text = "Attack and defend"
+
+[node name="PickButton" type="Button" parent="Margin/Page/Cards/TrainRaid/Column" unique_id=465293570]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"PaperButton"
+text = "Pick this"

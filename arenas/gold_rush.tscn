@@ -1,0 +1,341 @@
+[gd_scene format=3]
+
+[ext_resource type="Environment" path="res://themes/mood_gold_rush.tres" id="1_l2uu7"]
+[ext_resource type="PackedScene" path="res://models/arena_floors/floor_gold_rush.glb" id="2_4hon5"]
+[ext_resource type="PackedScene" path="res://models/scenery/river_straight.glb" id="3_jfx0i"]
+[ext_resource type="PackedScene" path="res://models/scenery/river_ford.glb" id="4_3k4la"]
+[ext_resource type="PackedScene" path="res://models/scenery/foot_bridge.glb" id="5_yuk1c"]
+[ext_resource type="PackedScene" path="res://models/scenery/mountains.glb" id="6_w46rn"]
+[ext_resource type="PackedScene" path="res://models/scenery/hills_pine.glb" id="7_xtyf2"]
+[ext_resource type="PackedScene" path="res://models/sky_and_weather/cloud_large.glb" id="8_e425e"]
+[ext_resource type="PackedScene" path="res://models/camps/tent.glb" id="9_xk6wy"]
+[ext_resource type="PackedScene" path="res://models/camps/banner_cowboy.glb" id="10_18ul0"]
+[ext_resource type="PackedScene" path="res://models/camps/campfire.glb" id="11_cq4d8"]
+[ext_resource type="PackedScene" path="res://models/camps/log_seat.glb" id="12_mgdlc"]
+[ext_resource type="PackedScene" path="res://models/camps/tipi_cream.glb" id="13_8j35u"]
+[ext_resource type="PackedScene" path="res://models/camps/tipi_ochre.glb" id="14_gpy01"]
+[ext_resource type="PackedScene" path="res://models/camps/banner_indian.glb" id="15_3kd7d"]
+[ext_resource type="PackedScene" path="res://models/camps/drying_rack.glb" id="16_fft4x"]
+[ext_resource type="PackedScene" path="res://models/camps/camp_dropoff.glb" id="17_bemnw"]
+[ext_resource type="PackedScene" path="res://models/gold/gold_pile.glb" id="18_b23ae"]
+[ext_resource type="PackedScene" path="res://models/gold/sluice_box.glb" id="19_4dijm"]
+[ext_resource type="PackedScene" path="res://models/gold/wheelbarrow.glb" id="20_ystcr"]
+[ext_resource type="PackedScene" path="res://models/camps/travois.glb" id="21_lumfo"]
+[ext_resource type="PackedScene" path="res://models/scenery/tree_pine.glb" id="22_145ir"]
+[ext_resource type="PackedScene" path="res://models/scenery/reeds.glb" id="23_y37rm"]
+[ext_resource type="PackedScene" path="res://models/scenery/rock_pile.glb" id="24_ofnbj"]
+[ext_resource type="PackedScene" path="res://models/scenery/rock_boulder.glb" id="25_l1jej"]
+[ext_resource type="PackedScene" path="res://models/gold/nugget_large.glb" id="26_j68iq"]
+[ext_resource type="PackedScene" path="res://models/gold/nugget_medium.glb" id="27_aye8u"]
+[ext_resource type="PackedScene" path="res://models/gold/nugget_small.glb" id="28_nneo5"]
+[ext_resource type="PackedScene" path="res://models/scenery/grass_tuft.glb" id="29_n3x2c"]
+[ext_resource type="PackedScene" path="res://models/scenery/bush_willow.glb" id="30_wwguy"]
+[ext_resource type="PackedScene" path="res://models/items/item_crate.glb" id="31_x800w"]
+[ext_resource type="Script" path="res://tools/preview_cast.gd" id="32_gidmo"]
+[ext_resource type="PackedScene" path="res://models/characters/prospector.glb" id="33_b4d8d"]
+[ext_resource type="PackedScene" path="res://models/characters/engineer.glb" id="34_t1ij8"]
+[ext_resource type="PackedScene" path="res://models/characters/scout.glb" id="35_bkte2"]
+[ext_resource type="PackedScene" path="res://models/characters/herder.glb" id="36_bxhjl"]
+
+[node name="GoldRush" type="Node3D" unique_id=469895329]
+
+[node name="Mood" type="WorldEnvironment" parent="." unique_id=205866918]
+environment = ExtResource("1_l2uu7")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=671631763]
+transform = Transform3D(0.9135454, -0.33317915, 0.23329456, 0, 0.57357645, 0.81915206, -0.40673664, -0.7483326, 0.5239881, 0, 0, 0)
+light_color = Color(1, 0.9529412, 0.8627451, 1)
+light_energy = 0.34782538
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 1.0
+directional_shadow_mode = 0
+directional_shadow_max_distance = 45.0
+
+[node name="SharedCamera" type="Camera3D" parent="." unique_id=774051488]
+transform = Transform3D(1, 0, 0, 0, 0.8767443, 0.48095685, 0, -0.48095685, 0.8767443, 0, 10, 16.5)
+fov = 38.0
+
+[node name="FloorGoldRush" type="Node3D" parent="." unique_id=316860113 instance=ExtResource("2_4hon5")]
+
+[node name="Scenery" type="Node3D" parent="." unique_id=1983963566]
+
+[node name="RiverStraight" type="Node3D" parent="Scenery" unique_id=1483442896 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9)
+
+[node name="RiverStraight2" type="Node3D" parent="Scenery" unique_id=1930841717 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7)
+
+[node name="RiverStraight3" type="Node3D" parent="Scenery" unique_id=703918885 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5)
+
+[node name="RiverStraight4" type="Node3D" parent="Scenery" unique_id=781673248 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
+
+[node name="RiverStraight5" type="Node3D" parent="Scenery" unique_id=658789940 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="RiverStraight6" type="Node3D" parent="Scenery" unique_id=255490757 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+
+[node name="RiverStraight7" type="Node3D" parent="Scenery" unique_id=2080704733 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+
+[node name="RiverStraight8" type="Node3D" parent="Scenery" unique_id=964683497 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7)
+
+[node name="RiverStraight9" type="Node3D" parent="Scenery" unique_id=2038903030 instance=ExtResource("3_jfx0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9)
+
+[node name="RiverFord" type="Node3D" parent="Scenery" unique_id=285106741 instance=ExtResource("4_3k4la")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+
+[node name="FootBridge" type="Node3D" parent="Scenery" unique_id=854610802 instance=ExtResource("5_yuk1c")]
+transform = Transform3D(1.15, 0, 0, 0, 1.15, 0, 0, 0, 1.15, 0, 0, -3.2)
+
+[node name="Mountains" type="Node3D" parent="Scenery" unique_id=2059447351 instance=ExtResource("6_w46rn")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -5, 0, -10.4)
+
+[node name="Mountains2" type="Node3D" parent="Scenery" unique_id=764113068 instance=ExtResource("6_w46rn")]
+transform = Transform3D(1.7, 0, 0, 0, 1.7, 0, 0, 0, 1.7, 9, 0, -10.8)
+
+[node name="HillsPine" type="Node3D" parent="Scenery" unique_id=1594481381 instance=ExtResource("7_xtyf2")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -11, 0, -9.6)
+
+[node name="HillsPine2" type="Node3D" parent="Scenery" unique_id=489626469 instance=ExtResource("7_xtyf2")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 11, 0, -9.6)
+
+[node name="CloudLarge" type="Node3D" parent="Scenery" unique_id=1975192354 instance=ExtResource("8_e425e")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 2, 6.6, -11.4)
+
+[node name="Tent" type="Node3D" parent="Scenery" unique_id=1782180112 instance=ExtResource("9_xk6wy")]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, -12, 0, -1.2)
+
+[node name="BannerCowboy" type="Node3D" parent="Scenery" unique_id=1765767431 instance=ExtResource("10_18ul0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.1, 0, -1.6)
+
+[node name="Campfire" type="Node3D" parent="Scenery" unique_id=1883209664 instance=ExtResource("11_cq4d8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9, 0, 0.6)
+
+[node name="LogSeat" type="Node3D" parent="Scenery" unique_id=232710956 instance=ExtResource("12_mgdlc")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -11.4, 0, 1.5)
+
+[node name="TipiCream" type="Node3D" parent="Scenery" unique_id=599889593 instance=ExtResource("13_8j35u")]
+transform = Transform3D(0.9396926, 0, -0.34202012, 0, 1, 0, 0.34202012, 0, 0.9396926, 12, 0, -1.4)
+
+[node name="TipiOchre" type="Node3D" parent="Scenery" unique_id=255044754 instance=ExtResource("14_gpy01")]
+transform = Transform3D(0.7361216, 0, -0.425, 0, 0.85, 0, 0.425, 0, 0.7361216, 14.3, 0, -2.6)
+
+[node name="BannerIndian" type="Node3D" parent="Scenery" unique_id=1951849525 instance=ExtResource("15_3kd7d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.1, 0, -1.8)
+
+[node name="Campfire2" type="Node3D" parent="Scenery" unique_id=1703352875 instance=ExtResource("11_cq4d8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0.5)
+
+[node name="DryingRack" type="Node3D" parent="Scenery" unique_id=984741304 instance=ExtResource("16_fft4x")]
+transform = Transform3D(0.76604444, 0, -0.6427876, 0, 1, 0, 0.6427876, 0, 0.76604444, 13.8, 0, 0.6)
+
+[node name="CampDropoff" type="Node3D" parent="Scenery" unique_id=1769939609 instance=ExtResource("17_bemnw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.6, 0, 2.6)
+
+[node name="CampDropoff2" type="Node3D" parent="Scenery" unique_id=982973860 instance=ExtResource("17_bemnw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.6, 0, 2.6)
+
+[node name="GoldPile" type="Node3D" parent="Scenery" unique_id=494200628 instance=ExtResource("18_b23ae")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -8.6, 0.05, 2.6)
+
+[node name="GoldPile2" type="Node3D" parent="Scenery" unique_id=1395512380 instance=ExtResource("18_b23ae")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 8.6, 0.05, 2.6)
+
+[node name="SluiceBox" type="Node3D" parent="Scenery" unique_id=1648938269 instance=ExtResource("19_4dijm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9, 0, 0.2)
+
+[node name="SluiceBox2" type="Node3D" parent="Scenery" unique_id=878911650 instance=ExtResource("19_4dijm")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.9, 0, 0.8)
+
+[node name="Wheelbarrow" type="Node3D" parent="Scenery" unique_id=1109998613 instance=ExtResource("20_ystcr")]
+transform = Transform3D(0.49999997, 0, 0.86602545, 0, 1, 0, -0.86602545, 0, 0.49999997, -5.6, 0, 3.8)
+
+[node name="Travois" type="Node3D" parent="Scenery" unique_id=1199174126 instance=ExtResource("21_lumfo")]
+transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, 6.4, 0, 4.2)
+
+[node name="TreePine" type="Node3D" parent="Scenery" unique_id=94026235 instance=ExtResource("22_145ir")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.4, 0, -5.6)
+
+[node name="TreePine2" type="Node3D" parent="Scenery" unique_id=1159534359 instance=ExtResource("22_145ir")]
+transform = Transform3D(1.1276312, 0, 0.41042417, 0, 1.2, 0, -0.41042417, 0, 1.1276312, -9, 0, -6.6)
+
+[node name="TreePine3" type="Node3D" parent="Scenery" unique_id=1330586735 instance=ExtResource("22_145ir")]
+transform = Transform3D(0.8426489, 0, 0.70706636, 0, 1.1, 0, -0.70706636, 0, 0.8426489, 6, 0, -6)
+
+[node name="TreePine4" type="Node3D" parent="Scenery" unique_id=1761286915 instance=ExtResource("22_145ir")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.6, 0, -6.8)
+
+[node name="TreePine5" type="Node3D" parent="Scenery" unique_id=139991529 instance=ExtResource("22_145ir")]
+transform = Transform3D(0.7878462, 0, 0.13891855, 0, 0.8, 0, -0.13891855, 0, 0.7878462, 4, 0, -7.4)
+
+[node name="Reeds" type="Node3D" parent="Scenery" unique_id=330235731 instance=ExtResource("23_y37rm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 5.6)
+
+[node name="Reeds2" type="Node3D" parent="Scenery" unique_id=1298118842 instance=ExtResource("23_y37rm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -1)
+
+[node name="Reeds3" type="Node3D" parent="Scenery" unique_id=612287746 instance=ExtResource("23_y37rm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4, 0, 7.6)
+
+[node name="RockPile" type="Node3D" parent="Scenery" unique_id=15899538 instance=ExtResource("24_ofnbj")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -3.4, 0, 5.6)
+
+[node name="RockBoulder" type="Node3D" parent="Scenery" unique_id=656819825 instance=ExtResource("25_l1jej")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 3.6, 0, 5.8)
+
+[node name="NuggetLarge" type="Node3D" parent="Scenery" unique_id=1844966264 instance=ExtResource("26_j68iq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 1.9)
+
+[node name="NuggetMedium" type="Node3D" parent="Scenery" unique_id=2114242862 instance=ExtResource("27_aye8u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 0, 4.2)
+
+[node name="NuggetSmall" type="Node3D" parent="Scenery" unique_id=398313382 instance=ExtResource("28_nneo5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0, -1.4)
+
+[node name="NuggetMedium2" type="Node3D" parent="Scenery" unique_id=1525318259 instance=ExtResource("27_aye8u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, 0, -2)
+
+[node name="NuggetSmall2" type="Node3D" parent="Scenery" unique_id=1135973795 instance=ExtResource("28_nneo5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6.2)
+
+[node name="NuggetMedium3" type="Node3D" parent="Scenery" unique_id=1319937847 instance=ExtResource("27_aye8u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1, 0, 6.9)
+
+[node name="GrassTuft" type="Node3D" parent="Scenery" unique_id=1497926250 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(-0.07944167, 0, 0.75583667, 0, 0.76, 0, -0.75583667, 0, -0.07944167, -15, 0, 6.78)
+
+[node name="BushWillow" type="Node3D" parent="Scenery" unique_id=1449591617 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.40905827, 0, 0.50514483, 0, 0.65, 0, -0.50514483, 0, 0.40905827, -7.82, 0, 7.57)
+
+[node name="GrassTuft2" type="Node3D" parent="Scenery" unique_id=762947326 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(0.48198393, 0, 0.6633939, 0, 0.82, 0, -0.6633939, 0, 0.48198393, -14.55, 0, 8.01)
+
+[node name="BushWillow2" type="Node3D" parent="Scenery" unique_id=1095209188 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.439833, 0, 0.7038799, 0, 0.83, 0, -0.7038799, 0, 0.439833, -9.09, 0, 5.91)
+
+[node name="GrassTuft3" type="Node3D" parent="Scenery" unique_id=1130104560 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(0.4114497, 0, 0.5663119, 0, 0.7, 0, -0.5663119, 0, 0.4114497, -14.84, 0, 5.67)
+
+[node name="BushWillow3" type="Node3D" parent="Scenery" unique_id=2047601805 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.09303024, 0, -0.8851245, 0, 0.89, 0, 0.8851245, 0, 0.09303024, -11.97, 0, 5.78)
+
+[node name="GrassTuft4" type="Node3D" parent="Scenery" unique_id=1496485067 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(-0.14861272, 0, 0.93830395, 0, 0.95, 0, -0.93830395, 0, -0.14861272, -8.54, 0, 7.34)
+
+[node name="BushWillow4" type="Node3D" parent="Scenery" unique_id=1545590290 instance=ExtResource("30_wwguy")]
+transform = Transform3D(-0.088964805, 0, -0.7245587, 0, 0.73, 0, 0.7245587, 0, -0.088964805, -12.02, 0, 5.91)
+
+[node name="GrassTuft5" type="Node3D" parent="Scenery" unique_id=614446112 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(0.2484663, 0, 0.9272888, 0, 0.96, 0, -0.9272888, 0, 0.2484663, -5.55, 0, 6.03)
+
+[node name="BushWillow5" type="Node3D" parent="Scenery" unique_id=1742486935 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.6598212, 0, -0.11634446, 0, 0.67, 0, 0.11634446, 0, 0.6598212, -4.23, 0, 6.41)
+
+[node name="GrassTuft6" type="Node3D" parent="Scenery" unique_id=533490565 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(0.35999998, 0, 0.6235384, 0, 0.72, 0, -0.6235384, 0, 0.35999998, -6.11, 0, 8.44)
+
+[node name="BushWillow6" type="Node3D" parent="Scenery" unique_id=764628164 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.6698092, 0, -0.5233122, 0, 0.85, 0, 0.5233122, 0, 0.6698092, -3.55, 0, 6.25)
+
+[node name="GrassTuft7" type="Node3D" parent="Scenery" unique_id=216204669 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(-0.24103321, 0, 0.7418241, 0, 0.78, 0, -0.7418241, 0, -0.24103321, -5.18, 0, 6.53)
+
+[node name="BushWillow7" type="Node3D" parent="Scenery" unique_id=2083607474 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.7063581, 0, 0.37557727, 0, 0.8, 0, -0.37557727, 0, 0.7063581, -6.44, 0, 8.07)
+
+[node name="GrassTuft8" type="Node3D" parent="Scenery" unique_id=1500244692 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(0.21013165, 0, -0.64671844, 0, 0.68, 0, 0.64671844, 0, 0.21013165, 3, 0, 6.15)
+
+[node name="BushWillow8" type="Node3D" parent="Scenery" unique_id=1942289278 instance=ExtResource("30_wwguy")]
+transform = Transform3D(-0.6004043, 0, 0.31924066, 0, 0.68, 0, -0.31924066, 0, -0.6004043, 12.54, 0, 8.51)
+
+[node name="GrassTuft9" type="Node3D" parent="Scenery" unique_id=1485490068 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(-0.8224221, 0, 0.25143978, 0, 0.86, 0, -0.25143978, 0, -0.8224221, 4.36, 0, 6.84)
+
+[node name="BushWillow9" type="Node3D" parent="Scenery" unique_id=1315019911 instance=ExtResource("30_wwguy")]
+transform = Transform3D(-0.88336605, 0, 0.10846366, 0, 0.89, 0, -0.10846366, 0, -0.88336605, 8.74, 0, 6.53)
+
+[node name="GrassTuft10" type="Node3D" parent="Scenery" unique_id=1266850257 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(-0.78937685, 0, 0.25648412, 0, 0.83, 0, -0.25648412, 0, -0.78937685, 3.48, 0, 5.81)
+
+[node name="BushWillow10" type="Node3D" parent="Scenery" unique_id=852695770 instance=ExtResource("30_wwguy")]
+transform = Transform3D(-0.23485288, 0, 0.72280294, 0, 0.76, 0, -0.72280294, 0, -0.23485288, 12.09, 0, 6.14)
+
+[node name="GrassTuft11" type="Node3D" parent="Scenery" unique_id=1779194296 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(0.43191394, 0, -0.81231177, 0, 0.92, 0, 0.81231177, 0, 0.43191394, 10.39, 0, 7.83)
+
+[node name="BushWillow11" type="Node3D" parent="Scenery" unique_id=70475010 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.32969853, 0, 0.858894, 0, 0.92, 0, -0.858894, 0, 0.32969853, 11.93, 0, 6.53)
+
+[node name="GrassTuft12" type="Node3D" parent="Scenery" unique_id=172287225 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(-0.6717515, 0, -0.6717514, 0, 0.95, 0, 0.6717514, 0, -0.6717515, 7.34, 0, 6.88)
+
+[node name="BushWillow12" type="Node3D" parent="Scenery" unique_id=1875937926 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.63847244, 0, -0.35391092, 0, 0.73, 0, 0.35391092, 0, 0.63847244, 11.32, 0, 8.02)
+
+[node name="GrassTuft13" type="Node3D" parent="Scenery" unique_id=176874661 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(-0.88986444, 0, -0.0155326305, 0, 0.89, 0, 0.0155326305, 0, -0.88986444, 5.68, 0, 8.13)
+
+[node name="BushWillow13" type="Node3D" parent="Scenery" unique_id=983649673 instance=ExtResource("30_wwguy")]
+transform = Transform3D(-0.3863998, 0, -0.8678681, 0, 0.95, 0, 0.8678681, 0, -0.3863998, 13.36, 0, 7.56)
+
+[node name="GrassTuft14" type="Node3D" parent="Scenery" unique_id=2024892482 instance=ExtResource("29_n3x2c")]
+transform = Transform3D(0.5909903, 0, -0.4453431, 0, 0.74, 0, 0.4453431, 0, 0.5909903, 8.45, 0, 8.38)
+
+[node name="BushWillow14" type="Node3D" parent="Scenery" unique_id=42508623 instance=ExtResource("30_wwguy")]
+transform = Transform3D(0.08362274, 0, 0.7956175, 0, 0.8, 0, -0.7956175, 0, 0.08362274, 4.68, 0, 7.02)
+
+[node name="ItemSpots" type="Node3D" parent="." unique_id=132411599]
+
+[node name="ItemCrate" type="Node3D" parent="ItemSpots" unique_id=1656809331 instance=ExtResource("31_x800w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4, 0, 0.6)
+
+[node name="ItemCrate2" type="Node3D" parent="ItemSpots" unique_id=1725607516 instance=ExtResource("31_x800w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 0.8)
+
+[node name="Spawns" type="Node3D" parent="." unique_id=984136324]
+
+[node name="Cowboys1" type="Marker3D" parent="Spawns" unique_id=2004244707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 1)
+
+[node name="Cowboys2" type="Marker3D" parent="Spawns" unique_id=9856571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 2.6)
+
+[node name="Cowboys3" type="Marker3D" parent="Spawns" unique_id=1418492681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 4)
+
+[node name="Cowboys4" type="Marker3D" parent="Spawns" unique_id=678714819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 1)
+
+[node name="Indians1" type="Marker3D" parent="Spawns" unique_id=1480447187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 1)
+
+[node name="Indians2" type="Marker3D" parent="Spawns" unique_id=1922540148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2.6)
+
+[node name="Indians3" type="Marker3D" parent="Spawns" unique_id=945205913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 4)
+
+[node name="Indians4" type="Marker3D" parent="Spawns" unique_id=483010181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 1)
+
+[node name="PreviewCast" type="Node3D" parent="." unique_id=2018637486]
+script = ExtResource("32_gidmo")
+
+[node name="Prospector" type="Node3D" parent="PreviewCast" unique_id=251438864 instance=ExtResource("33_b4d8d")]
+transform = Transform3D(0.64278764, 0, 0.76604444, 0, 1, 0, -0.76604444, 0, 0.64278764, -3.6, 0, 2.6)
+
+[node name="Engineer" type="Node3D" parent="PreviewCast" unique_id=203114094 instance=ExtResource("34_t1ij8")]
+transform = Transform3D(0.49999997, 0, 0.86602545, 0, 1, 0, -0.86602545, 0, 0.49999997, -6.6, 0, 1.6)
+
+[node name="Scout" type="Node3D" parent="PreviewCast" unique_id=1966836282 instance=ExtResource("35_bkte2")]
+transform = Transform3D(0.64278764, 0, -0.76604444, 0, 1, 0, 0.76604444, 0, 0.64278764, 3.8, 0, 2.4)
+
+[node name="Herder" type="Node3D" parent="PreviewCast" unique_id=1701267677 instance=ExtResource("36_bxhjl")]
+transform = Transform3D(0.76604444, 0, -0.6427876, 0, 1, 0, 0.6427876, 0, 0.76604444, 6.6, 0, 1.8)

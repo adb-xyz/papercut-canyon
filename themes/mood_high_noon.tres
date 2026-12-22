@@ -1,0 +1,21 @@
+[gd_resource type="Environment" format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_sky.gdshader" id="1_ewg0k"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jd6aq"]
+shader = ExtResource("1_ewg0k")
+shader_parameter/top_color = Color(0.9647059, 0.8509804, 0.5411765, 1)
+shader_parameter/horizon_color = Color(0.99215686, 0.9529412, 0.83137256, 1)
+shader_parameter/low = null
+shader_parameter/high = null
+
+[sub_resource type="Sky" id="Sky_bm3n0"]
+sky_material = SubResource("ShaderMaterial_jd6aq")
+
+[resource]
+resource_name = "Bleached noon"
+background_mode = 2
+sky = SubResource("Sky_bm3n0")
+ambient_light_source = 2
+ambient_light_color = Color(0.9137255, 0.8117647, 0.6117647, 1)
+ambient_light_energy = 0.3051662

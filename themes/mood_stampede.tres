@@ -1,0 +1,21 @@
+[gd_resource type="Environment" format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_sky.gdshader" id="1_1qehb"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yoce4"]
+shader = ExtResource("1_1qehb")
+shader_parameter/top_color = Color(0.7176471, 0.8784314, 0.8235294, 1)
+shader_parameter/horizon_color = Color(0.9529412, 0.9411765, 0.8117647, 1)
+shader_parameter/low = null
+shader_parameter/high = null
+
+[sub_resource type="Sky" id="Sky_jhwuy"]
+sky_material = SubResource("ShaderMaterial_yoce4")
+
+[resource]
+resource_name = "Green pasture"
+background_mode = 2
+sky = SubResource("Sky_jhwuy")
+ambient_light_source = 2
+ambient_light_color = Color(0.8392157, 0.9019608, 0.8, 1)
+ambient_light_energy = 0.29610032

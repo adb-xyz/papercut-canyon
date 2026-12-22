@@ -1,0 +1,82 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_fhl5v"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/canyon_run.png" id="2_al2q2"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_ajoo6"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/play.png" id="4_ydogh"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/rules.png" id="5_mi2as"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/settings.png" id="6_kdisc"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/quit.png" id="7_ob2w7"]
+
+[node name="Pause" type="Control" unique_id=649344051]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_fhl5v")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=1093629976]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_al2q2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=51472295]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_ajoo6")
+expand_mode = 1
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1881077340]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Board" type="PanelContainer" parent="Center" unique_id=950941065]
+layout_mode = 2
+theme_type_variation = &"WoodPanel"
+
+[node name="Column" type="VBoxContainer" parent="Center/Board" unique_id=543520015]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Text" type="Label" parent="Center/Board/Column" unique_id=605440975]
+layout_mode = 2
+theme_type_variation = &"LightTitleLabel"
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="CarryOnButton" type="Button" parent="Center/Board/Column" unique_id=27523519]
+custom_minimum_size = Vector2(480, 0)
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "Carry on"
+icon = ExtResource("4_ydogh")
+alignment = 0
+
+[node name="RulesButton" type="Button" parent="Center/Board/Column" unique_id=737191771]
+custom_minimum_size = Vector2(480, 0)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+text = "Rules"
+icon = ExtResource("5_mi2as")
+alignment = 0
+
+[node name="SettingsButton" type="Button" parent="Center/Board/Column" unique_id=1087896634]
+custom_minimum_size = Vector2(480, 0)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+text = "Settings"
+icon = ExtResource("6_kdisc")
+alignment = 0
+
+[node name="LeaveMatchButton" type="Button" parent="Center/Board/Column" unique_id=1539287969]
+custom_minimum_size = Vector2(480, 0)
+layout_mode = 2
+theme_type_variation = &"DangerButton"
+text = "Leave match"
+icon = ExtResource("7_ob2w7")
+alignment = 0

@@ -1,0 +1,185 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_uq8nh"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/train_raid.png" id="2_leksu"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_ajgb8"]
+[ext_resource type="Texture2D" path="res://ui/icons/mode_train_raid.png" id="4_ar7b5"]
+[ext_resource type="Texture2D" path="res://ui/hud/marker_indian.png" id="5_7r5bh"]
+[ext_resource type="Texture2D" path="res://ui/hud/marker_cowboy.png" id="6_ojvam"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_a.png" id="7_yid7n"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_x.png" id="8_orump"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_y.png" id="9_kmhhs"]
+
+[node name="RulesCard" type="Control" unique_id=1882956323]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_uq8nh")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=701017693]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_leksu")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=885434030]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_ajgb8")
+expand_mode = 1
+
+[node name="Center" type="CenterContainer" parent="." unique_id=350976881]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Card" type="PanelContainer" parent="Center" unique_id=1471459121]
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Row" type="HBoxContainer" parent="Center/Card" unique_id=568427180]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="TrainRaid" type="TextureRect" parent="Center/Card/Row" unique_id=1264157578]
+custom_minimum_size = Vector2(760, 428)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_leksu")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Column" type="VBoxContainer" parent="Center/Card/Row" unique_id=239037798]
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Row" type="HBoxContainer" parent="Center/Card/Row/Column" unique_id=797391972]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ModeTrainRaid" type="TextureRect" parent="Center/Card/Row/Column/Row" unique_id=402997056]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_ar7b5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Center/Card/Row/Column/Row" unique_id=1540595795]
+layout_mode = 2
+theme_type_variation = &"TitleLabel"
+text = "Train Raid"
+
+[node name="Row2" type="HBoxContainer" parent="Center/Card/Row/Column" unique_id=1756265675]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MarkerIndian" type="TextureRect" parent="Center/Card/Row/Column/Row2" unique_id=861453745]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_7r5bh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Center/Card/Row/Column/Row2" unique_id=1604415588]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Board the train and uncouple the wagons."
+autowrap_mode = 3
+
+[node name="Row3" type="HBoxContainer" parent="Center/Card/Row/Column" unique_id=426236071]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MarkerCowboy" type="TextureRect" parent="Center/Card/Row/Column/Row3" unique_id=1535872623]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_ojvam")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Center/Card/Row/Column/Row3" unique_id=309314633]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Keep the train whole until the station."
+autowrap_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="Center/Card/Row/Column" unique_id=409934109]
+layout_mode = 2
+
+[node name="Prompt" type="HBoxContainer" parent="Center/Card/Row/Column" unique_id=1922252950]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PadA" type="TextureRect" parent="Center/Card/Row/Column/Prompt" unique_id=410820574]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_yid7n")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Center/Card/Row/Column/Prompt" unique_id=65382828]
+layout_mode = 2
+text = "Grab, mount, pull a pin"
+
+[node name="Prompt2" type="HBoxContainer" parent="Center/Card/Row/Column" unique_id=765692131]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PadX" type="TextureRect" parent="Center/Card/Row/Column/Prompt2" unique_id=574102479]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_orump")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Center/Card/Row/Column/Prompt2" unique_id=440652389]
+layout_mode = 2
+text = "Lasso or bow"
+
+[node name="Prompt3" type="HBoxContainer" parent="Center/Card/Row/Column" unique_id=1686275596]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PadY" type="TextureRect" parent="Center/Card/Row/Column/Prompt3" unique_id=162259189]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_kmhhs")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Center/Card/Row/Column/Prompt3" unique_id=256594593]
+layout_mode = 2
+text = "Your skill"
+
+[node name="Row4" type="HBoxContainer" parent="Center/Card/Row/Column" unique_id=1233263315]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Text" type="Label" parent="Center/Card/Row/Column/Row4" unique_id=710174489]
+layout_mode = 2
+text = "Starts in"
+
+[node name="Countdown" type="ProgressBar" parent="Center/Card/Row/Column/Row4" unique_id=242137560]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+value = 70.0
+show_percentage = false

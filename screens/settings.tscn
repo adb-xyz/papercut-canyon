@@ -1,0 +1,321 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_jpehg"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/horse_thieves.png" id="2_j1ni8"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_m58w1"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/back.png" id="4_i4tvj"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/music.png" id="5_uodx4"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/sound.png" id="6_4emqf"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/chat.png" id="7_uvuw2"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_a.png" id="8_5mx2g"]
+[ext_resource type="Texture2D" path="res://ui/input/key_j.png" id="9_4l0h3"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_x.png" id="10_i200o"]
+[ext_resource type="Texture2D" path="res://ui/input/key_k.png" id="11_1wxc1"]
+[ext_resource type="Texture2D" path="res://ui/input/pad_y.png" id="12_tp1wn"]
+[ext_resource type="Texture2D" path="res://ui/input/key_l.png" id="13_klpjf"]
+
+[node name="Settings" type="Control" unique_id=141034005]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_jpehg")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=1034572536]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_j1ni8")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=470066383]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_m58w1")
+expand_mode = 1
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=857989478]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 56
+
+[node name="Page" type="VBoxContainer" parent="Margin" unique_id=299108393]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Header" type="HBoxContainer" parent="Margin/Page" unique_id=1498290185]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="BackButton" type="Button" parent="Margin/Page/Header" unique_id=155440147]
+layout_mode = 2
+size_flags_vertical = 4
+theme_type_variation = &"IconButton"
+icon = ExtResource("4_i4tvj")
+
+[node name="Text" type="Label" parent="Margin/Page/Header" unique_id=306623349]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"LightTitleLabel"
+text = "Settings"
+
+[node name="Tabs" type="TabContainer" parent="Margin/Page" unique_id=71000125]
+layout_mode = 2
+size_flags_vertical = 3
+current_tab = 0
+
+[node name="Sound and picture" type="HBoxContainer" parent="Margin/Page/Tabs" unique_id=1535032315]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 70
+metadata/_tab_index = 0
+
+[node name="Sound" type="VBoxContainer" parent="Margin/Page/Tabs/Sound and picture" unique_id=675394063]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Tabs/Sound and picture/Sound" unique_id=2068386874]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Music" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Sound/Row" unique_id=1804937585]
+modulate = Color(0.36862746, 0.23137255, 0.11764706, 1)
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_uodx4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Tabs/Sound and picture/Sound/Row" unique_id=113950454]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+text = "Music"
+
+[node name="MusicVolume" type="HSlider" parent="Margin/Page/Tabs/Sound and picture/Sound/Row" unique_id=1867661766]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+value = 70.0
+
+[node name="Row2" type="HBoxContainer" parent="Margin/Page/Tabs/Sound and picture/Sound" unique_id=826732759]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Sound" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Sound/Row2" unique_id=357192824]
+modulate = Color(0.36862746, 0.23137255, 0.11764706, 1)
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_4emqf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Tabs/Sound and picture/Sound/Row2" unique_id=1870910574]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+text = "Effects"
+
+[node name="EffectsVolume" type="HSlider" parent="Margin/Page/Tabs/Sound and picture/Sound/Row2" unique_id=592381607]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+value = 85.0
+
+[node name="Row3" type="HBoxContainer" parent="Margin/Page/Tabs/Sound and picture/Sound" unique_id=1838151822]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Chat" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Sound/Row3" unique_id=472673693]
+modulate = Color(0.36862746, 0.23137255, 0.11764706, 1)
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_uvuw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Tabs/Sound and picture/Sound/Row3" unique_id=1195778672]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+text = "Shouts"
+
+[node name="ShoutsVolume" type="HSlider" parent="Margin/Page/Tabs/Sound and picture/Sound/Row3" unique_id=1248907774]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+value = 60.0
+
+[node name="HSeparator" type="HSeparator" parent="Margin/Page/Tabs/Sound and picture/Sound" unique_id=2083180201]
+layout_mode = 2
+
+[node name="FullScreen" type="CheckButton" parent="Margin/Page/Tabs/Sound and picture/Sound" unique_id=1136576707]
+layout_mode = 2
+button_pressed = true
+text = "Full screen"
+
+[node name="InkLines" type="CheckButton" parent="Margin/Page/Tabs/Sound and picture/Sound" unique_id=1583796549]
+layout_mode = 2
+button_pressed = true
+text = "Ink lines"
+
+[node name="PaperGrain" type="CheckButton" parent="Margin/Page/Tabs/Sound and picture/Sound" unique_id=574507103]
+layout_mode = 2
+button_pressed = true
+text = "Paper grain"
+
+[node name="CameraShake" type="CheckButton" parent="Margin/Page/Tabs/Sound and picture/Sound" unique_id=845989151]
+layout_mode = 2
+text = "Camera shake"
+
+[node name="Accessibility" type="VBoxContainer" parent="Margin/Page/Tabs/Sound and picture" unique_id=2120169747]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+
+[node name="Text" type="Label" parent="Margin/Page/Tabs/Sound and picture/Accessibility" unique_id=720785225]
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+text = "For this player"
+
+[node name="ToggleInsteadOfHold" type="CheckBox" parent="Margin/Page/Tabs/Sound and picture/Accessibility" unique_id=388790906]
+layout_mode = 2
+text = "Toggle instead of hold"
+
+[node name="OneHandedLayout" type="CheckBox" parent="Margin/Page/Tabs/Sound and picture/Accessibility" unique_id=436573801]
+layout_mode = 2
+text = "One-handed layout"
+
+[node name="LargeTeamMarkers" type="CheckBox" parent="Margin/Page/Tabs/Sound and picture/Accessibility" unique_id=1269877194]
+layout_mode = 2
+button_pressed = true
+text = "Large team markers"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Tabs/Sound and picture/Accessibility" unique_id=1150516712]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Text" type="Label" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row" unique_id=1369217376]
+layout_mode = 2
+text = "Knock-out time"
+
+[node name="KnockOutTime" type="HSlider" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row" unique_id=737859500]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = 1.0
+max_value = 6.0
+value = 3.0
+
+[node name="Text2" type="Label" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row" unique_id=1041695842]
+layout_mode = 2
+text = "3 seconds"
+
+[node name="Row2" type="HBoxContainer" parent="Margin/Page/Tabs/Sound and picture/Accessibility" unique_id=1662544446]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="PadA" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row2" unique_id=16023986]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_5mx2g")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="KeyJ" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row2" unique_id=1359702431]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_4l0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row2" unique_id=323227739]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Action"
+
+[node name="ChangeButton" type="Button" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row2" unique_id=690037347]
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_font_sizes/font_size = 24
+text = "Change"
+
+[node name="Row3" type="HBoxContainer" parent="Margin/Page/Tabs/Sound and picture/Accessibility" unique_id=1033197159]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="PadX" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row3" unique_id=239711933]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("10_i200o")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="KeyK" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row3" unique_id=534919851]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("11_1wxc1")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row3" unique_id=778504676]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Lasso or bow"
+
+[node name="ChangeButton" type="Button" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row3" unique_id=470723053]
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_font_sizes/font_size = 24
+text = "Change"
+
+[node name="Row4" type="HBoxContainer" parent="Margin/Page/Tabs/Sound and picture/Accessibility" unique_id=1531256223]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="PadY" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row4" unique_id=1504193837]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("12_tp1wn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="KeyL" type="TextureRect" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row4" unique_id=771179634]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("13_klpjf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row4" unique_id=555224240]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Skill"
+
+[node name="ChangeButton" type="Button" parent="Margin/Page/Tabs/Sound and picture/Accessibility/Row4" unique_id=278571582]
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_font_sizes/font_size = 24
+text = "Change"

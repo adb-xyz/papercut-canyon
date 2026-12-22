@@ -1,0 +1,391 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_3ioov"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/horse_thieves.png" id="2_66c7q"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_81gbw"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/back.png" id="4_bb01e"]
+[ext_resource type="Texture2D" path="res://ui/portraits/wrangler_full.png" id="5_p2are"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_tengallon.png" id="6_1j20c"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_bowler.png" id="7_cf687"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_tophat.png" id="8_76ta6"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_sombrero.png" id="9_hw6o7"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_chef.png" id="10_cpbv1"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_boot.png" id="11_23eh2"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_felt.png" id="12_piuxr"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_furcap.png" id="13_ibgdj"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/hat_sunhat.png" id="14_yd4bk"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/bandana_red.png" id="15_nlkkr"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/bandana_teal.png" id="16_6b52y"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/bandana_ochre.png" id="17_1h8u6"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/bandana_night.png" id="18_qmlma"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/saddle_parade.png" id="19_5l3o1"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/saddle_racing.png" id="20_5v4pv"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/blanket_star.png" id="21_i1b51"]
+[ext_resource type="Texture2D" path="res://ui/unlocks/blanket_stripe.png" id="22_bltai"]
+
+[node name="Wardrobe" type="Control" unique_id=1769576328]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_3ioov")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=1394417877]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_66c7q")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=1569085847]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_81gbw")
+expand_mode = 1
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=562502299]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 56
+
+[node name="Page" type="VBoxContainer" parent="Margin" unique_id=1912164342]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Header" type="HBoxContainer" parent="Margin/Page" unique_id=1543346752]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="BackButton" type="Button" parent="Margin/Page/Header" unique_id=947618732]
+layout_mode = 2
+size_flags_vertical = 4
+theme_type_variation = &"IconButton"
+icon = ExtResource("4_bb01e")
+
+[node name="Text" type="Label" parent="Margin/Page/Header" unique_id=150408244]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"LightTitleLabel"
+text = "Wardrobe"
+
+[node name="Body" type="HBoxContainer" parent="Margin/Page" unique_id=1811715852]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 28
+
+[node name="Preview" type="PanelContainer" parent="Margin/Page/Body" unique_id=1697495299]
+layout_mode = 2
+theme_type_variation = &"CowboyPanel"
+
+[node name="Column" type="VBoxContainer" parent="Margin/Page/Body/Preview" unique_id=1200374826]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="WranglerFull" type="TextureRect" parent="Margin/Page/Body/Preview/Column" unique_id=639281791]
+custom_minimum_size = Vector2(380, 540)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_p2are")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="Label" parent="Margin/Page/Body/Preview/Column" unique_id=1096727459]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+text = "The Wrangler"
+horizontal_alignment = 1
+
+[node name="Tabs" type="TabContainer" parent="Margin/Page/Body" unique_id=1548621814]
+layout_mode = 2
+size_flags_horizontal = 3
+current_tab = 0
+
+[node name="Hats" type="GridContainer" parent="Margin/Page/Body/Tabs" unique_id=754154100]
+visible = false
+layout_mode = 2
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 14
+columns = 5
+metadata/_tab_index = 0
+
+[node name="HatTengallon" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=639603771]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("6_1j20c")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HatBowler" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=1533495947]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("7_cf687")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HatTophat" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=925457683]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("8_76ta6")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HatSombrero" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=1245474676]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("9_hw6o7")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HatChef" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=2008315914]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("10_cpbv1")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HatBoot" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=1016876452]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("11_23eh2")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HatFelt" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=2056202986]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+disabled = true
+icon = ExtResource("12_piuxr")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HatFurcap" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=924074515]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+disabled = true
+icon = ExtResource("13_ibgdj")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HatSunhat" type="Button" parent="Margin/Page/Body/Tabs/Hats" unique_id=1830570260]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+disabled = true
+icon = ExtResource("14_yd4bk")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Bandanas" type="GridContainer" parent="Margin/Page/Body/Tabs" unique_id=855305488]
+visible = false
+layout_mode = 2
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 14
+columns = 5
+metadata/_tab_index = 1
+
+[node name="BandanaRed" type="Button" parent="Margin/Page/Body/Tabs/Bandanas" unique_id=912721023]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("15_nlkkr")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BandanaTeal" type="Button" parent="Margin/Page/Body/Tabs/Bandanas" unique_id=520652197]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("16_6b52y")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BandanaOchre" type="Button" parent="Margin/Page/Body/Tabs/Bandanas" unique_id=1604659176]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("17_1h8u6")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BandanaNight" type="Button" parent="Margin/Page/Body/Tabs/Bandanas" unique_id=571756853]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("18_qmlma")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Saddles and blankets" type="GridContainer" parent="Margin/Page/Body/Tabs" unique_id=1820971920]
+visible = false
+layout_mode = 2
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 14
+columns = 5
+metadata/_tab_index = 2
+
+[node name="SaddleParade" type="Button" parent="Margin/Page/Body/Tabs/Saddles and blankets" unique_id=1025302165]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("19_5l3o1")
+icon_alignment = 1
+expand_icon = true
+
+[node name="SaddleRacing" type="Button" parent="Margin/Page/Body/Tabs/Saddles and blankets" unique_id=123321970]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("20_5v4pv")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BlanketStar" type="Button" parent="Margin/Page/Body/Tabs/Saddles and blankets" unique_id=1724139158]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("21_i1b51")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BlanketStripe" type="Button" parent="Margin/Page/Body/Tabs/Saddles and blankets" unique_id=1626473289]
+custom_minimum_size = Vector2(210, 200)
+layout_mode = 2
+theme_type_variation = &"PaperButton"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0.45)
+theme_override_constants/icon_max_width = 150
+icon = ExtResource("22_bltai")
+icon_alignment = 1
+expand_icon = true

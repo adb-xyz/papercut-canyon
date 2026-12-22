@@ -1,0 +1,21 @@
+[gd_resource type="Environment" format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_sky.gdshader" id="1_mxfln"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lxkmw"]
+shader = ExtResource("1_mxfln")
+shader_parameter/top_color = Color(0.6627451, 0.85882354, 0.8901961, 1)
+shader_parameter/horizon_color = Color(0.9647059, 0.9254902, 0.8235294, 1)
+shader_parameter/low = null
+shader_parameter/high = null
+
+[sub_resource type="Sky" id="Sky_byukv"]
+sky_material = SubResource("ShaderMaterial_lxkmw")
+
+[resource]
+resource_name = "Prairie noon"
+background_mode = 2
+sky = SubResource("Sky_byukv")
+ambient_light_source = 2
+ambient_light_color = Color(0.8117647, 0.8901961, 0.9019608, 1)
+ambient_light_energy = 0.29714724

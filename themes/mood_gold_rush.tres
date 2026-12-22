@@ -1,0 +1,21 @@
+[gd_resource type="Environment" format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_sky.gdshader" id="1_4j7b5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cp2ak"]
+shader = ExtResource("1_4j7b5")
+shader_parameter/top_color = Color(0.56078434, 0.8156863, 0.8627451, 1)
+shader_parameter/horizon_color = Color(0.9137255, 0.9490196, 0.8666667, 1)
+shader_parameter/low = null
+shader_parameter/high = null
+
+[sub_resource type="Sky" id="Sky_ccxni"]
+sky_material = SubResource("ShaderMaterial_cp2ak")
+
+[resource]
+resource_name = "River valley"
+background_mode = 2
+sky = SubResource("Sky_ccxni")
+ambient_light_source = 2
+ambient_light_color = Color(0.8117647, 0.9019608, 0.8862745, 1)
+ambient_light_energy = 0.29602158

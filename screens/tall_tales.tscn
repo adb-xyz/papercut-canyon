@@ -1,0 +1,157 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/papercut_theme.tres" id="1_0765x"]
+[ext_resource type="Texture2D" path="res://ui/mode_cards/tall_tales.png" id="2_33flh"]
+[ext_resource type="Texture2D" path="res://ui/panels/scrim.png" id="3_8trqq"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/vote.png" id="4_xcqg8"]
+[ext_resource type="Texture2D" path="res://ui/glyphs/chat.png" id="5_rw5h2"]
+
+[node name="TallTales" type="Control" unique_id=1884007917]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_0765x")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=139015976]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2_33flh")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="TextureRect" parent="." unique_id=1294004271]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("3_8trqq")
+expand_mode = 1
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=2089368236]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 56
+
+[node name="Page" type="VBoxContainer" parent="Margin" unique_id=1815267758]
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="Banner" type="PanelContainer" parent="Margin/Page" unique_id=1782522900]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"RibbonPanel"
+
+[node name="Text" type="Label" parent="Margin/Page/Banner" unique_id=485484409]
+layout_mode = 2
+theme_type_variation = &"LightHeadingLabel"
+text = "Vote for the best tale"
+horizontal_alignment = 1
+
+[node name="Tales" type="GridContainer" parent="Margin/Page" unique_id=452327320]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="Tale" type="PanelContainer" parent="Margin/Page/Tales" unique_id=1559971259]
+custom_minimum_size = Vector2(760, 0)
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Tales/Tale" unique_id=395054207]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Text" type="Label" parent="Margin/Page/Tales/Tale/Row" unique_id=1094729228]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "The bison asked for directions, and got them."
+autowrap_mode = 3
+
+[node name="VoteButton" type="Button" parent="Margin/Page/Tales/Tale/Row" unique_id=964315390]
+layout_mode = 2
+theme_type_variation = &"IconPrimaryButton"
+icon = ExtResource("4_xcqg8")
+
+[node name="Tale2" type="PanelContainer" parent="Margin/Page/Tales" unique_id=1465505147]
+custom_minimum_size = Vector2(760, 0)
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Tales/Tale2" unique_id=7329909]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Text" type="Label" parent="Margin/Page/Tales/Tale2/Row" unique_id=1990923497]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "I lassoed the moon. It lassoed me back."
+autowrap_mode = 3
+
+[node name="VoteButton" type="Button" parent="Margin/Page/Tales/Tale2/Row" unique_id=1377405264]
+layout_mode = 2
+theme_type_variation = &"IconPrimaryButton"
+icon = ExtResource("4_xcqg8")
+
+[node name="Tale3" type="PanelContainer" parent="Margin/Page/Tales" unique_id=414986217]
+custom_minimum_size = Vector2(760, 0)
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Tales/Tale3" unique_id=1192433037]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Text" type="Label" parent="Margin/Page/Tales/Tale3/Row" unique_id=326833260]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Nobody saw the pie. The pie saw everybody."
+autowrap_mode = 3
+
+[node name="VoteButton" type="Button" parent="Margin/Page/Tales/Tale3/Row" unique_id=1428167470]
+layout_mode = 2
+theme_type_variation = &"IconPrimaryButton"
+icon = ExtResource("4_xcqg8")
+
+[node name="Tale4" type="PanelContainer" parent="Margin/Page/Tales" unique_id=1762606308]
+custom_minimum_size = Vector2(760, 0)
+layout_mode = 2
+theme_type_variation = &"PaperPanel"
+
+[node name="Row" type="HBoxContainer" parent="Margin/Page/Tales/Tale4" unique_id=33383217]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Text" type="Label" parent="Margin/Page/Tales/Tale4/Row" unique_id=355895263]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "My horse still won’t talk about the bridge."
+autowrap_mode = 3
+
+[node name="VoteButton" type="Button" parent="Margin/Page/Tales/Tale4/Row" unique_id=373538983]
+layout_mode = 2
+theme_type_variation = &"IconPrimaryButton"
+icon = ExtResource("4_xcqg8")
+
+[node name="Write" type="HBoxContainer" parent="Margin/Page" unique_id=2077014665]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Legend" type="LineEdit" parent="Margin/Page/Write" unique_id=382286655]
+custom_minimum_size = Vector2(900, 0)
+layout_mode = 2
+placeholder_text = "Write your one-line legend"
+
+[node name="TellItButton" type="Button" parent="Margin/Page/Write" unique_id=323026839]
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "Tell it"
+icon = ExtResource("5_rw5h2")
