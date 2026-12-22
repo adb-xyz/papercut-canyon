@@ -4,6 +4,13 @@ A paper cut-out Wild West party game for up to eight people on one screen. Two t
 
 Open `project.godot` in Godot 4.8 and press F5. The first import takes a minute or two.
 
+## Play
+- [In the browser](https://adb-xyz.github.io/papercut-canyon/)
+- [Download for Steam Deck and Linux](https://adb-xyz.github.io/papercut-canyon/download/PapercutCanyon-SteamDeck-Linux.zip)
+- [Download for Windows](https://adb-xyz.github.io/papercut-canyon/download/PapercutCanyon-Windows.zip)
+
+Every push to `main` rebuilds all three.
+
 ## Controls
 | | Keyboard, left side | Keyboard, right side | Gamepad |
 | --- | --- | --- | --- |

@@ -1,4 +1,4 @@
-name: Build and publish the browser version
+name: Build and publish the game
 
 on:
   push:
@@ -27,9 +27,9 @@ jobs:
           path: |
             ~/godot
             ~/.local/share/godot/export_templates
-          key: godot-${{ env.GODOT_VERSION }}-web
+          key: godot-${{ env.GODOT_VERSION }}-web-desktop
 
-      - name: Install Godot and the web export templates
+      - name: Install Godot and the export templates
         if: steps.godot.outputs.cache-hit != 'true'
         working-directory: ${{ runner.temp }}
         run: |
@@ -41,7 +41,7 @@ jobs:
           mkdir -p "$HOME/godot" "$TEMPLATES"
           unzip -q godot.zip -d "$HOME/godot"
           mv "$HOME"/godot/Godot_v* "$HOME/godot/godot"
-          unzip -qj templates.tpz "templates/web_nothreads*" templates/version.txt -d "$TEMPLATES"
+          unzip -qj templates.tpz "templates/web_nothreads*" templates/linux_release.x86_64 templates/windows_release_x86_64.exe templates/version.txt -d "$TEMPLATES"
 
       - name: Export the game
         run: |
@@ -49,6 +49,18 @@ jobs:
           "$HOME/godot/godot" --headless --import
           "$HOME/godot/godot" --headless --export-release "Web" build/web/index.html
           test -s build/web/index.wasm && test -s build/web/index.pck
+
+      # Served next to the browser game, at download/<name>.zip
+      - name: Add the Steam Deck and Windows downloads
+        run: |
+          mkdir -p build/linux build/windows build/web/download
+          "$HOME/godot/godot" --headless --export-release "Linux and Steam Deck" build/linux/PapercutCanyon.x86_64
+          "$HOME/godot/godot" --headless --export-release "Windows" build/windows/PapercutCanyon.exe
+          chmod +x build/linux/PapercutCanyon.x86_64
+          cp packaging/READ_ME.txt build/linux/
+          cp packaging/READ_ME.txt build/windows/
+          (cd build/linux && zip -q ../web/download/PapercutCanyon-SteamDeck-Linux.zip PapercutCanyon.x86_64 READ_ME.txt)
+          (cd build/windows && zip -q ../web/download/PapercutCanyon-Windows.zip PapercutCanyon.exe READ_ME.txt)
 
       - uses: actions/upload-pages-artifact@v5
         with:
