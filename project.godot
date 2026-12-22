@@ -8,6 +8,12 @@ boot_splash/show_image=false
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://ui/logo/app_icon.png"
 
+[autoload]
+
+Game="*res://game/game.gd"
+Pads="*res://game/pads.gd"
+Sfx="*res://game/sfx.gd"
+
 [display]
 window/size/viewport_width=1920
 window/size/viewport_height=1080

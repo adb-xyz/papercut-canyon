@@ -2,7 +2,7 @@ extends Control
 # The studio boot screen, timed to loading/jingle.mp3. It loads next_scene in the background while it plays.
 # PRESS START, Enter, or A or Start on a pad goes to next_scene. Pressing earlier skips the sequence.
 
-@export_file("*.tscn") var next_scene := "res://tools/preview.tscn"
+@export_file("*.tscn") var next_scene := "res://game/main.tscn"
 
 ## Show START GAME first. Always on in a browser, where sound needs a click.
 @export var wait_for_click := false

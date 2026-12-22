@@ -1,22 +1,50 @@
-# Papercut Canyon art, Godot 4 project
+# Papercut Canyon
 
-Open `project.godot` in Godot 4.8 (the version it was built and checked with). The first import takes a minute or two.
-Press F5 to start the game: the studio loading screen plays, and PRESS START (or Enter, or A on a pad) opens a viewer at the main menu. There you flip through all 13 game screens and 8 arenas with the left and right arrow keys, or A and D.
+A paper cut-out Wild West party game for up to eight people on one screen. Two teams, the Cowboys and the Indians, play 5, 7 or 9 short rounds, each a different mini-game. The last round is always the Showdown.
+
+Open `project.godot` in Godot 4.8 and press F5. The first import takes a minute or two.
+
+## Controls
+| | Keyboard, left side | Keyboard, right side | Gamepad |
+| --- | --- | --- | --- |
+| Move | W A S D | arrow keys | left stick |
+| Action: grab, mount, use an item, shove | J | comma or numpad 1 | A |
+| Lasso or bow | K | full stop or numpad 2 | X |
+| Skill | L | slash or numpad 3 | Y |
+| Team ability, once per round, whole team together | Q + E | Shift or numpad 0 | L1 + R1 |
+| Emotes | 1 to 4 | numpad 4, 5, 6, 8 | d-pad |
+| Pause | Esc | Esc | Start |
+
+Keys go by their place on the keyboard, so WASD is ZQSD on AZERTY. Buttons can be changed under Settings.
+
+## Not in the game yet
+- Online play, room codes and spectators.
+- Victory poses in the wardrobe.
+
+## The game code
+- `game/main.gd` runs the menus, lobby, rounds, results and awards. `game/game.gd` keeps the score and the saved data.
+- `game/world.gd` runs one round, `game/actor.gd` one player, `game/bot.gd` the computer players and `game/rig.gd` the character animation.
+- `game/modes/` has one script per mini-game. `game/data.gd` holds the characters, items and balance numbers.
+- `game/sfx.gd` makes every sound effect in code. The three tunes in `game/sound/` were written for this game.
+
+## Checks
+- `godot --headless --path . res://tools/check.tscn` loads every script.
+- `MODE=gold_rush SIZE=3 N=20 godot --headless --path . res://tools/sim.tscn` lets bots play 20 fast rounds and prints who won. Run it after you change a balance number.
 
 ## What is where
-- `loading/` the Weekly Limit Studios loading screen with its jingle. It loads `next_scene` in the background; point that at your own menu when the game logic exists.
+- `loading/` the Weekly Limit Studios loading screen with its jingle. It loads `game/main.tscn` in the background.
 - `models/` 183 models as .glb. 1 unit is 1 metre, everything faces +Z, the origin is on the ground. `tools/models.json` maps each id to its file.
 - `materials/` one shared paper material per colour, plus the ink outline. Change a colour here and it changes on every model.
 - `shaders/` paper look, ink line and sky.
-- `arenas/` eight arenas. `ItemSpots`, `Spawns` and `SharedCamera` are ready to use. Delete `PreviewCast` in the real game: it only shows the scale.
+- `arenas/` eight arenas. `ItemSpots`, `Spawns` and `SharedCamera` are ready to use. `PreviewCast` only shows the scale, and the game removes it.
 - `themes/` `papercut_theme.tres` (general), `cowboy_theme.tres`, `indian_theme.tres`, and a light and sky mood per arena (`mood_*.tres`).
-- `screens/` 13 layouts with named nodes. They have no game logic and the names and numbers in them are samples.
+- `screens/` 13 layouts with named nodes. The names and numbers in them are samples, which the game replaces.
 - `ui/` every picture as PNG. The vector originals are in the separate UI kit.
 - `tools/` the scripts that built all of this. `paper_import.gd` runs on every model import and puts the shared materials on it. The build scripts overwrite the arenas, themes and screens, so do not run them after you start editing those by hand.
 
 ## Animations
 Horses, bison and longhorns: gallop, walk, idle. Train vehicles: drive. Fires, tumbleweed, stars and similar props have their own loop.
-The eight characters have no walk, ride or throw animations yet. Their arms, legs and heads are separate parts, and the cheer and dizzy heads are in `models/heads`.
+`game/rig.gd` moves the eight characters by turning their separate parts, so they have no animation clips.
 
 ## Before release
 - The beadwork, blanket and tipi patterns are plain placeholders until Native advisers have confirmed them.
